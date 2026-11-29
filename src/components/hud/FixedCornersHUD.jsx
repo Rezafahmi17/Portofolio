@@ -59,7 +59,7 @@ export default function FixedCornersHUD({ onCopyEmail, emailCopied, isDrawerOpen
             REZA FAHMI
           </span>
           <span className="hidden md:inline text-white/85">
-            {' '}— FULL-STACK &amp; AI ENGINEER
+            {' '}— FULL-STACK WEB DEVELOPER
           </span>
         </button>
 

@@ -194,7 +194,7 @@ export default function HeroCanvas({ onOpenQuickProject }) {
               <span className="inline-flex flex-wrap items-baseline gap-x-3">
                 <span>{EDITORIAL_PROFILE.heroHeadlineBottom}</span>
                 <span className="font-serif italic font-normal lowercase text-[0.78em] tracking-normal underline decoration-[#121212]/40 decoration-2 underline-offset-4">
-                  for web &amp; AI
+                  for web apps
                 </span>
               </span>
             </h1>

@@ -124,7 +124,7 @@ export default function EditorialShowcase({ onSelectWork }) {
               Kurasi proyek web aplikasi produksi dan spesialisasi inti di bidang{' '}
               <span className="text-[#F4EFE6] font-semibold">Full-Stack Web (Next.js, TypeScript, React, Node/Express)</span>,{' '}
               <span className="text-[#F4EFE6] font-semibold">Multi-Tenant, Marketplace COD &amp; Audit SHA-256</span>, serta{' '}
-              <span className="text-[#F4EFE6] font-semibold">Hermes AI &amp; IBM Granite</span>.
+              <span className="text-[#F4EFE6] font-semibold">Cloud Deployment &amp; Database Engineering</span>.
               Klik tiket mana saja untuk membuka studi kasus lengkap.
             </p>
           </div>

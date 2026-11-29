@@ -3,8 +3,8 @@
 export const PORTFOLIO_DATA = {
   profile: {
     name: "Reza Fahmi Alkhamdani",
-    role: "Junior Web Developer · Full-Stack & AI Engineer",
-    bio: "Mahasiswa D3 Manajemen Informatika Politeknik Negeri Lampung dengan pengalaman kepemimpinan organisasi, pengembangan web full-stack, serta pencipta terdaftar Hak Cipta resmi Kemenkumham RI (No. 001584450). Terampil pada Frontend (Next.js, TypeScript, React, Vite, Tailwind CSS, HTML, CSS, PHP), Backend (Node.js, Express, Prisma ORM, JWT Auth, Multi-Tenant), Database (PostgreSQL, MySQL, SQL Server, Supabase), Microsoft Office, serta AI Agents (Hermes AI Telegram/WhatsApp, IBM SkillsBuild AI Agent & IBM Granite).",
+    role: "Junior Web Developer · Full-Stack Web Developer",
+    bio: "Mahasiswa D3 Manajemen Informatika Politeknik Negeri Lampung dengan pengalaman kepemimpinan organisasi, pengembangan web full-stack, serta pencipta terdaftar Hak Cipta resmi Kemenkumham RI (No. 001584450). Terampil pada Frontend (Next.js, TypeScript, React, Vite, Tailwind CSS, HTML, CSS, PHP), Backend (Node.js, Express, Prisma ORM, JWT Auth, Multi-Tenant, Socket.IO), Database (PostgreSQL, MySQL, SQL Server, Supabase), Microsoft Office, serta Cloud Deployment (AWS, Vercel, Netlify).",
     location: "Bandar Mataram, Lampung Tengah, Lampung",
     phone: "+62 812 7873 4115",
     email: "rezaalkhamdani@gmail.com",

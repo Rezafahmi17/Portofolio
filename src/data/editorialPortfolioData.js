@@ -9,15 +9,15 @@ export const EDITORIAL_PROFILE = {
   displayBannerName: 'REZA FAHMI',
   fullName: 'Reza Fahmi Alkhamdani',
   handle: '@rezafahmi17',
-  hudBrand: 'REZA FAHMI — JUNIOR WEB & AI DEVELOPER',
-  badgeRole: 'JUNIOR WEB & AI DEVELOPER',
-  role: 'Junior Web Developer · Full-Stack & AI Engineer',
+  hudBrand: 'REZA FAHMI — FULL-STACK WEB DEVELOPER',
+  badgeRole: 'FULL-STACK WEB DEVELOPER',
+  role: 'Junior Web Developer · Full-Stack Web Developer',
   degree: 'D3 Manajemen Informatika — Politeknik Negeri Lampung',
   availability: 'AVAILABLE FOR 2026 PROJECTS',
   heroHeadlineTop: "YOUR PRODUCT'S",
   heroHeadlineBottom: 'BACKSTAGE PASS',
   heroSubheadline:
-    'Mahasiswa Manajemen Informatika Politeknik Negeri Lampung yang merancang aplikasi web full-stack (Next.js, TypeScript, React, Tailwind, Node.js, Prisma, Multi-Database), sistem Multi-Tenant, Marketplace COD KampusBalik (TokoTrif), serta solusi AI Agent otomatis.',
+    'Mahasiswa Manajemen Informatika Politeknik Negeri Lampung yang merancang aplikasi web full-stack (Next.js, TypeScript, React, Tailwind, Node.js, Prisma, Multi-Database), sistem Multi-Tenant, serta Marketplace COD KampusBalik (TokoTrif).',
   locationBadge: 'BANDAR MATARAM · LAMPUNG',
   location: 'Bandar Mataram, Lampung Tengah, Lampung',
   institution: 'Politeknik Negeri Lampung',
@@ -37,7 +37,7 @@ export const EDITORIAL_PROFILE = {
   },
   narrative: [
     'Halo! Saya Reza Fahmi Alkhamdani, Mahasiswa Diploma III (D3) Manajemen Informatika di Politeknik Negeri Lampung dengan kombinasi pengalaman pengembangan web full-stack dan kepemimpinan organisasi. Saya terampil membangun antarmuka Frontend (Next.js, TypeScript, React, Vite, Tailwind CSS, HTML, CSS, PHP), layanan Backend (Node.js, Express, Prisma ORM, JWT Auth), serta pengelolaan Database (PostgreSQL, MySQL, SQL Server, Supabase).',
-    'Selain merancang portal produksi seperti SIM ORMAWA, HMJ & HIMA Politeknik Negeri Lampung berarsitektur Multi-Tenant dengan Audit Log SHA-256, platform POS Kasirin, marketplace multi-toko COD KampusBalik (TokoTrif), pemesanan QR UMKM Kopi Nusantara, dan portal sekolah ber-dashboard JWT CRUD, saya aktif mengeksplorasi AI Agent otomatis (Hermes AI Telegram/WhatsApp, IBM Granite, AWS Cloud) serta memimpin sebagai Kepala Departemen Pembinaan UKM Olahraga Polinela & Ketua Pelaksana DIREKTUR CUP Se-Lampung.',
+    'Selain merancang portal produksi seperti SIM ORMAWA, HMJ & HIMA Politeknik Negeri Lampung berarsitektur Multi-Tenant dengan Audit Log SHA-256, platform POS Kasirin, marketplace multi-toko COD KampusBalik (TokoTrif), pemesanan QR UMKM Kopi Nusantara, dan portal sekolah ber-dashboard JWT CRUD, saya aktif memperdalam Cloud Computing (AWS), manajemen database relasional, serta memimpin sebagai Kepala Departemen Pembinaan UKM Olahraga Polinela & Ketua Pelaksana DIREKTUR CUP Se-Lampung.',
   ],
 };
 
@@ -47,8 +47,8 @@ export const TOP_MARQUEE_TAGS = [
   '[Node.js · Express · Prisma]',
   '[PostgreSQL · MySQL · Supabase]',
   '[Multi-Tenant & SHA-256 Audit]',
-  '[AI Agents & Hermes Bot]',
-  '[IBM Granite & AWS Cloud]',
+  '[Socket.IO & Real-Time Web]',
+  '[AWS Cloud & Vercel]',
   '[Microsoft Office & Teamwork]',
 ];
 
@@ -86,7 +86,7 @@ export const HERO_STICKERS = [
   {
     id: 'sticker-ai-chip',
     type: 'tech-ticket',
-    label: 'MULTI-TENANT & HERMES AI',
+    label: 'MULTI-TENANT & REAL-TIME WEB',
     sublabel: 'FULL-STACK // 2026',
     bg: '#6E44FF',
     fg: '#F6F5F0',
@@ -126,8 +126,8 @@ export const BACKSTAGE_INSTRUMENTS = [
   },
   {
     id: 'inst-agents',
-    title: 'AI & Hermes Bot',
-    subtitle: 'Telegram/WA & IBM Granite',
+    title: 'Real-Time & Auth',
+    subtitle: 'Socket.IO · JWT · RBAC',
     color: '#EA337E',
     shape: 'ticket-bow',
     iconType: 'bot',
@@ -727,10 +727,10 @@ export const SERVICES_SETLIST = [
   },
   {
     number: '04',
-    title: 'AI Agents, Hermes Bot & Cloud',
+    title: 'Cloud Deployment & Real-Time',
     summary:
-      'Otomatisasi AI Agent dengan Hermes AI (integrasi Telegram & WhatsApp), pemrosesan data IBM Granite, serta deployment di AWS & Netlify.',
-    tags: ['Hermes AI', 'Telegram/WA', 'IBM Granite', 'AWS Cloud'],
+      'Deployment aplikasi web produksi dengan Vercel, Netlify, AWS Cloud, komunikasi real-time Socket.IO, serta manajemen proyek terstruktur.',
+    tags: ['Socket.IO', 'AWS Cloud', 'Vercel', 'Netlify'],
   },
 ];
 
@@ -889,12 +889,12 @@ export const STACK_MATRIX = [
     ],
   },
   {
-    category: 'AI, CLOUD & OFFICE TOOLS',
+    category: 'CLOUD, TOOLS & DEPLOYMENT',
     items: [
       'Microsoft Office',
-      'AI Agents',
-      'Hermes AI (Telegram/WA)',
-      'IBM Granite LLM',
+      'Socket.IO Real-Time',
+      'Linux Server',
+      'ExcelJS',
       'AWS Cloud & EC2',
       'Turborepo & pnpm',
       'Git & GitHub',

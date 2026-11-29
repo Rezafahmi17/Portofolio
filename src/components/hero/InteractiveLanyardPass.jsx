@@ -660,12 +660,12 @@ export default function InteractiveLanyardPass({ stageRef, resetSignal = 0 }) {
                 <span>·</span>
                 <span>SQL &amp; Supabase</span>
                 <span>·</span>
-                <span>AI Agents</span>
+                <span>Next.js &amp; TS</span>
               </div>
 
               {/* Bold Condensed Role Headline */}
               <div className="font-condensed uppercase text-[25px] sm:text-[29px] leading-[0.94] tracking-[-0.01em] text-[#121212] mb-4">
-                FULL-STACK &amp; AI
+                FULL-STACK WEB
                 <br />
                 DEVELOPER
               </div>

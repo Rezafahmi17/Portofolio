@@ -32,7 +32,7 @@ export function resolveCaseStudyItem(itemOrSlug) {
       title: detail.title,
       shortTitle: shortWords,
       category: detail.category || 'Verified Credential',
-      creativeField: detail.category || 'Engineering & AI Credential',
+      creativeField: detail.category || 'Engineering & Web Credential',
       duration: `${detail.year || '2025–2026'} · Verified Document`,
       year: detail.year || '2026',
       client:
@@ -46,7 +46,7 @@ export function resolveCaseStudyItem(itemOrSlug) {
       tagline: detail.tagline,
       challenge:
         detail.tagline ||
-        'Dokumentasi kompetensi resmi yang memvalidasi penguasaan materi teknis dan praktik rekayasa perangkat lunak/AI.',
+        'Dokumentasi kompetensi resmi yang memvalidasi penguasaan materi teknis dan praktik rekayasa perangkat lunak.',
       solution:
         detail.solution ||
         'Menyelesaikan seluruh modul pembelajaran, evaluasi ujian akhir, serta implementasi studi kasus sesuai standar industri penyelenggara.',
