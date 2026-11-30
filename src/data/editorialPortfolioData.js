@@ -25,7 +25,7 @@ export const EDITORIAL_PROFILE = {
   email: 'rezaalkhamdani@gmail.com',
   phone: '+62 812 7873 4115',
   whatsappUrl: 'https://wa.me/6281278734115',
-  portfolioUrl: 'https://portofolio-reza-fahmi-alkhamdani.netlify.app',
+  portfolioUrl: 'https://rezafahmialkhamdani.web.id',
   cvUrl: '/CV_REZA_FAHMI_ALKHAMDANI.pdf',
   cvFileName: 'CV_REZA_FAHMI_ALKHAMDANI.pdf',
   avatar: '/profile.webp',
