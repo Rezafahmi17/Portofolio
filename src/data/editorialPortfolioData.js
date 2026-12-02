@@ -17,7 +17,7 @@ export const EDITORIAL_PROFILE = {
   heroHeadlineTop: "YOUR PRODUCT'S",
   heroHeadlineBottom: 'BACKSTAGE PASS',
   heroSubheadline:
-    'Mahasiswa Manajemen Informatika Politeknik Negeri Lampung yang merancang aplikasi web full-stack (Next.js, TypeScript, React, Tailwind, Node.js, Prisma, Multi-Database), sistem Multi-Tenant, serta Marketplace COD KampusBalik (TokoTrif).',
+    'Mahasiswa Manajemen Informatika Politeknik Negeri Lampung yang merancang aplikasi web full-stack (Next.js, TypeScript, React, Tailwind, Node.js, Prisma, Multi-Database), sistem Multi-Tenant, serta Marketplace COD KampusBalik (TokoTrif), serta Aplikasi Mobile JEKPOL Polinela.',
   locationBadge: 'BANDAR MATARAM · LAMPUNG',
   location: 'Bandar Mataram, Lampung Tengah, Lampung',
   institution: 'Politeknik Negeri Lampung',
@@ -66,7 +66,7 @@ export const HERO_STICKERS = [
   {
     id: 'sticker-verified',
     type: 'pill-stamp',
-    label: '24+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
+    label: '26+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
     bg: '#F6F5F0',
     fg: '#121212',
     accent: '#FF3B00',
@@ -144,12 +144,12 @@ export const BACKSTAGE_INSTRUMENTS = [
   },
 ];
 
-// 8 Curated Flagship Case Studies (All 5 Real Web Projects + 3 Verified AI/Cloud Specializations)
+// 9 Curated Flagship Case Studies (All 5 Real Web Projects + 3 Verified AI/Cloud Specializations)
 export const SELECTED_WORKS = [
   {
     id: 'work-01',
     number: '01',
-    total: '08',
+    total: '09',
     slug: 'sim-ormawa-hmj',
     title: 'SIM ORMAWA, HMJ & HIMA — Politeknik Negeri Lampung',
     shortTitle: 'SIM ORMAWA POLINELA',
@@ -236,6 +236,7 @@ export const SELECTED_WORKS = [
     stack: [
       'Hak Cipta No. 001584450',
       'Next.js',
+      'Flutter & Dart',
       'React',
       'TypeScript',
       'Tailwind CSS',
@@ -258,7 +259,123 @@ export const SELECTED_WORKS = [
   {
     id: 'work-02',
     number: '02',
-    total: '08',
+    total: '09',
+    slug: 'jekpol-polinela',
+    title: 'JEKPOL — Aplikasi Pemesanan Ojek Politeknik Negeri Lampung',
+    shortTitle: 'JEKPOL POLINELA',
+    ticketTitle: 'JEKPOL OJEK KAMPUS',
+    category: 'Mobile App · Flutter & PHP',
+    creativeField: 'Mobile Ride-Hailing App, Atomic Locks & Google Maps · Hak Cipta Kemenkumham No. 001671659',
+    year: '2026',
+    duration: '2026 · Localhost Dev & Hak Cipta Terdaftar',
+    client: 'Politeknik Negeri Lampung (Mahasiswa & Civitas Akademika)',
+    role: 'Mobile & Backend Developer · Pencipta & Pemegang Hak Cipta Resmi',
+    deliverables: [
+      'Surat Pencatatan Hak Cipta Kemenkumham RI (No. 001671659)',
+      'Aplikasi Mobile Android Flutter (Customer, Driver, Admin & Super Admin)',
+      'Backend PHP REST API + MySQL Atomic Locks (FOR UPDATE)',
+      'Integrasi Google Maps API (Directions, Geocoding & Tarif Otomatis)',
+      'Verifikasi Dokumen Driver, Sistem Penalti & Log Audit Admin',
+    ],
+    toolBadges: ['HK', 'FL', 'PHP'],
+    ticketBg: '#15803D',
+    ticketFg: '#F6F5F0',
+    ticketTextLight: true,
+    gridMode: 'right-5',
+    heroImg: '/hackathon-base/jekpol-polinela.webp',
+    hakCipta: {
+      terdaftar: true,
+      nomorPencatatan: '001671659',
+      nomorPermohonan: 'EC002026253690',
+      tanggalPermohonan: '1 Desember 2026',
+      tanggalPengumuman: '1 Desember 2026',
+      jenisCiptaan: 'Program Komputer',
+      judulCiptaan: 'Aplikasi Pemesanan Ojek Politeknik Negeri Lampung',
+      masaPerlindungan: '50 Tahun sejak pertama kali diumumkan',
+      instansi: 'Kementerian Hukum Republik Indonesia (DJKI)',
+      pemegangHakCipta: 'Atika Arpan, S.Kom., M.Kom dan Reza Fahmi Alkhamdani',
+      pencipta: [
+        'Atika Arpan, S.Kom., M.Kom',
+        'Reza Fahmi Alkhamdani',
+        'Shakinah Zulayni',
+        'Muhammad Berlian Syasmita',
+        'Ilham Kurniawan Rizki',
+      ],
+      pdfUrl: '/certificates/hak-cipta-jekpol-polinela.pdf',
+      lampiranImg: '/certificates/hak-cipta-jekpol-lampiran.webp',
+      certImg: '/certificates/hak-cipta-jekpol-polinela.webp',
+    },
+    galleryImgs: [
+      {
+        src: '/hackathon-base/jekpol-polinela.webp',
+        caption: 'Showcase 3 layar utama JEKPOL Polinela: Autentikasi Akun, Beranda Pemesanan Customer dengan Google Maps, dan Radar Driver Online.',
+      },
+      {
+        src: '/hackathon-base/jekpol-customer-map.webp',
+        caption: 'Antarmuka Customer: Pencarian lokasi tujuan cepat (Gerbang Utama Polinela, Gedung Rektorat), estimasi tarif otomatis, dan pelacakan driver.',
+      },
+      {
+        src: '/hackathon-base/jekpol-driver-online.webp',
+        caption: 'Antarmuka Driver: Toggle status Online/Offline, peta posisi real-time area Rajabasa/Polinela, dan penerimaan pesanan tercepat (atomic lock).',
+      },
+      {
+        src: '/hackathon-base/jekpol-admin-users.webp',
+        caption: 'Panel Admin & Super Admin: Manajemen pengguna (Customer, Driver, Admin), blokir akun, reset password, serta penghapusan dengan retensi audit.',
+      },
+      {
+        src: '/hackathon-base/jekpol-register-driver.webp',
+        caption: 'Alur registrasi khusus Driver dengan input NPM, kontak, serta data kendaraan bermotor (merek, plat nomor, warna).',
+      },
+      {
+        src: '/certificates/hak-cipta-jekpol-polinela.webp',
+        caption: 'Surat Pencatatan Hak Cipta Resmi Kementerian Hukum RI (DJKI) No. 001671659 (Permohonan EC002026253690) — Program Komputer.',
+      },
+      {
+        src: '/certificates/hak-cipta-jekpol-lampiran.webp',
+        caption: 'Lampiran Resmi Pencipta Hak Cipta Kemenkumham RI — Mencantumkan Reza Fahmi Alkhamdani sebagai Pencipta & Pemegang Hak Cipta.',
+      },
+    ],
+    tagline:
+      'Aplikasi mobile pemesanan ojek online khusus lingkungan mahasiswa Politeknik Negeri Lampung berbasis Flutter, PHP REST API, MySQL, dan Google Maps API yang telah resmi tercatat Hak Cipta (HKI) di Kementerian Hukum RI.',
+    challenge:
+      'Mobilitas mahasiswa di sekitar area kampus Politeknik Negeri Lampung sering membutuhkan transportasi ojek yang aman, terjangkau, terverifikasi antar-mahasiswa (berbasis NPM & KTM), serta bebas dari bentrok pesanan antar-driver.',
+    solution:
+      'Merancang dan membangun aplikasi mobile JEKPOL menggunakan Flutter (Dart) dengan backend PHP REST API dan database MySQL (saat ini berjalan pada server lokal/localhost). Dilengkapi 4 role RBAC (Customer, Driver, Admin, Super Admin), perhitungan tarif otomatis berbasis jarak Google Maps, transaksi database atomik (FOR UPDATE) agar pesanan hanya diambil satu driver tercepat, serta resmi memperoleh Surat Pencatatan Hak Cipta Kemenkumham RI No. 001671659.',
+    features: [
+      'Tercatat Hak Cipta Resmi Kemenkumham RI (HKI): Nomor Pencatatan 001671659 / Permohonan EC002026253690 kategori Program Komputer (Reza Fahmi Alkhamdani sebagai Pencipta & Pemegang Hak Cipta).',
+      '4 Role Akses Lengkap (RBAC): Portal terpisah untuk Customer, Driver, Admin operasional, dan Super Admin dengan manajemen akun & log audit.',
+      'Integrasi Google Maps & Tarif Otomatis: Pencarian lokasi kampus (Gerbang Utama Polinela, Gedung Rektorat), estimasi jarak, serta tarif otomatis (Tarif Dasar Rp 3.000 + Rp 2.500/km) yang tersimpan permanen per pesanan.',
+      'Atomic Order Locking (FOR UPDATE): Mencegah race condition saat banyak driver mengambil pesanan bersamaan melalui transaksi MySQL atomik.',
+      'Verifikasi Dokumen Driver & Manajemen Pengguna: Registrasi driver dengan data kendaraan & verifikasi KTM, blokir/buka blokir akun, reset password, serta soft-delete dengan retensi data audit.',
+      'Fallback GPS Kampus & Pembayaran Tunai: Simulasi otomatis koordinat area Polinela untuk pengujian lokal dan konfirmasi pembayaran tunai (Cash).',
+      'Source code terbuka di GitHub (github.com/Rezafahmi17/jekpol-polinela) — saat ini berjalan pada environment pengembangan lokal (localhost/XAMPP).',
+    ],
+    impact: [
+      'Meraih perlindungan hukum Hak Cipta (HKI) selama 50 tahun dari Direktorat Jenderal Kekayaan Intelektual (DJKI) Kementerian Hukum RI.',
+      'Menghadirkan solusi transportasi ojek kampus yang terverifikasi khusus civitas akademika Politeknik Negeri Lampung.',
+      'Membuktikan kemampuan pengembangan aplikasi mobile lintas-platform Flutter (Dart) yang terintegrasi penuh dengan REST API PHP, MySQL, dan Google Maps.',
+    ],
+    stack: [
+      'Hak Cipta No. 001671659',
+      'Flutter',
+      'Dart',
+      'PHP REST API',
+      'MySQL',
+      'Google Maps API',
+      'RBAC',
+      'Atomic Lock SQL',
+      'Android Mobile',
+      'Localhost / XAMPP',
+    ],
+    links: {
+      github: 'https://github.com/Rezafahmi17/jekpol-polinela',
+      hakCiptaPdf: '/certificates/hak-cipta-jekpol-polinela.pdf',
+    },
+  },
+  {
+    id: 'work-03',
+    number: '03',
+    total: '09',
     slug: 'kasirin',
     title: 'Kasirin — Aplikasi Kasir & Multi-Tenant Commerce',
     shortTitle: 'KASIRIN COMMERCE',
@@ -324,9 +441,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-03',
-    number: '03',
-    total: '08',
+    id: 'work-04',
+    number: '04',
+    total: '09',
     slug: 'tokotrif',
     title: 'TokoTrif (KampusBalik) — Marketplace Multi-Toko COD Kampus',
     shortTitle: 'KAMPUSBALIK COD',
@@ -394,9 +511,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-04',
-    number: '04',
-    total: '08',
+    id: 'work-05',
+    number: '05',
+    total: '09',
     slug: 'kopi-nusantara',
     title: 'Kopi Nusantara — QR Ordering & Tracking',
     shortTitle: 'KOPI NUSANTARA',
@@ -465,9 +582,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-05',
-    number: '05',
-    total: '08',
+    id: 'work-06',
+    number: '06',
+    total: '09',
     slug: 'portfolio-website-smanrp',
     title: 'SMA N 1 Rajabasa Permai Plus — Website Sekolah',
     shortTitle: 'SMAN 1 RP PLUS',
@@ -535,9 +652,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-06',
-    number: '06',
-    total: '08',
+    id: 'work-07',
+    number: '07',
+    total: '09',
     slug: 'skillsbuild-ai-agents',
     title: 'AI Agents & Hermes Telegram/WhatsApp Bot',
     shortTitle: 'AI & HERMES BOT',
@@ -597,9 +714,9 @@ export const SELECTED_WORKS = [
     links: {},
   },
   {
-    id: 'work-07',
-    number: '07',
-    total: '08',
+    id: 'work-08',
+    number: '08',
+    total: '09',
     slug: 'backend-js-dicoding',
     title: 'Back-End Node.js/Express & AWS Cloud',
     shortTitle: 'BACKEND & AWS',
@@ -648,9 +765,9 @@ export const SELECTED_WORKS = [
     links: {},
   },
   {
-    id: 'work-08',
-    number: '08',
-    total: '08',
+    id: 'work-09',
+    number: '09',
+    total: '09',
     slug: 'ibm-granite-credly',
     title: 'IBM Granite Data Intelligence',
     shortTitle: 'IBM GRANITE AI',
@@ -712,21 +829,21 @@ export const SERVICES_SETLIST = [
     tags: ['HTML & CSS', 'React + Vite', 'Tailwind CSS', 'PHP'],
   },
   {
-    number: '02',
+    number: '03',
     title: 'Backend API, JWT & Multi-Tenant',
     summary:
       'Arsitektur server Node.js & Express dengan autentikasi JWT, sistem CRUD panel admin, serta isolasi data Multi-Tenant berjenjang.',
     tags: ['Node.js', 'Express', 'JWT Auth', 'Multi-Tenant'],
   },
   {
-    number: '03',
+    number: '04',
     title: 'Multi-Database & Administration',
     summary:
       'Perancangan skema relasional, query terstruktur, manajemen data aplikasi, serta pelaporan menggunakan MySQL, SQL Server, Supabase, & MS Office.',
     tags: ['MySQL', 'SQL Server', 'Supabase', 'MS Office'],
   },
   {
-    number: '04',
+    number: '05',
     title: 'Cloud Deployment & Real-Time',
     summary:
       'Deployment aplikasi web produksi dengan Vercel, Netlify, AWS Cloud, komunikasi real-time Socket.IO, serta manajemen proyek terstruktur.',
@@ -905,7 +1022,7 @@ export const STACK_MATRIX = [
   },
 ];
 
-// Complete Playground / Archive Vault (24 Verified Projects, Certificates & Hak Cipta)
+// Complete Playground / Archive Vault (26 Verified Projects, Certificates & Hak Cipta)
 export const PLAYGROUND_ARCHIVE = [
   {
     slug: 'sim-ormawa-hmj',
@@ -926,6 +1043,26 @@ export const PLAYGROUND_ARCHIVE = [
     img: '/certificates/hak-cipta-sim-ormawa-polinela.webp',
     accent: '#10B981',
     code: 'HK-01',
+  },
+  {
+    slug: 'jekpol-polinela',
+    title: 'JEKPOL — Aplikasi Pemesanan Ojek Politeknik Negeri Lampung',
+    category: 'MOBILE APPS',
+    issuer: 'Flutter · PHP · Google Maps (Localhost)',
+    year: '2026',
+    img: '/hackathon-base/jekpol-polinela.webp',
+    accent: '#15803D',
+    code: 'MOB-01',
+  },
+  {
+    slug: 'hak-cipta-jekpol',
+    title: 'Surat Pencatatan Hak Cipta JEKPOL Polinela (Kemenkumham RI)',
+    category: 'HAK CIPTA RESMI',
+    issuer: 'DJKI Kemenkumham RI · No. 001671659',
+    year: '2026',
+    img: '/certificates/hak-cipta-jekpol-polinela.webp',
+    accent: '#15803D',
+    code: 'HK-02',
   },
   {
     slug: 'kasirin',

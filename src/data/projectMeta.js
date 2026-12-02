@@ -191,6 +191,22 @@ export const PROJECT_META = [
     color: "bg-blue-600",
     img: "/hackathon-base/tokotrif-kampusbalik.png",
   },
+  {
+    id: 24,
+    slug: "jekpol-polinela",
+    title: "JEKPOL — Aplikasi Pemesanan Ojek Polinela",
+    category: "Featured Mobile Project",
+    color: "bg-green-700",
+    img: "/hackathon-base/jekpol-polinela.webp",
+  },
+  {
+    id: 25,
+    slug: "hak-cipta-jekpol",
+    title: "Surat Hak Cipta JEKPOL Polinela (Kemenkumham RI)",
+    category: "Hak Cipta Resmi DJKI",
+    color: "bg-emerald-700",
+    img: "/certificates/hak-cipta-jekpol-polinela.webp",
+  },
 ];
 
 export const PROJECT_META_BY_SLUG = PROJECT_META.reduce((accumulator, item) => {

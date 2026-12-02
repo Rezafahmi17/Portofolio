@@ -65,32 +65,35 @@ export default function EditorialShowcase({ onSelectWork }) {
     };
   }, [viewMode]);
 
-  // Stacked 8-Ticket Deck Fan Transforms (Screenshot 3 Reference)
+  // Stacked 9-Ticket Deck Fan Transforms (Screenshot 3 Reference)
   const fanTransforms = [
     deckFanned
-      ? 'translate(-210px, -52px) rotate(-21deg)'
-      : 'translate(-96px, -40px) rotate(-14deg)',
+      ? 'translate(-224px, -56px) rotate(-22deg)'
+      : 'translate(-104px, -42px) rotate(-15deg)',
     deckFanned
-      ? 'translate(-150px, -36px) rotate(-15deg)'
-      : 'translate(-68px, -26px) rotate(-10deg)',
+      ? 'translate(-168px, -40px) rotate(-17deg)'
+      : 'translate(-78px, -30px) rotate(-11deg)',
     deckFanned
-      ? 'translate(-90px, -20px) rotate(-9deg)'
-      : 'translate(-40px, -14px) rotate(-6deg)',
+      ? 'translate(-112px, -24px) rotate(-11deg)'
+      : 'translate(-52px, -18px) rotate(-7deg)',
     deckFanned
-      ? 'translate(-30px, -4px) rotate(-3deg)'
-      : 'translate(-14px, -2px) rotate(-2deg)',
+      ? 'translate(-56px, -8px) rotate(-5deg)'
+      : 'translate(-26px, -6px) rotate(-3deg)',
     deckFanned
-      ? 'translate(30px, 4px) rotate(3deg)'
-      : 'translate(14px, 4px) rotate(2deg)',
+      ? 'translate(0px, 0px) rotate(0deg)'
+      : 'translate(0px, 2px) rotate(0deg)',
     deckFanned
-      ? 'translate(90px, 16px) rotate(9deg)'
-      : 'translate(42px, 14px) rotate(6deg)',
+      ? 'translate(56px, 8px) rotate(5deg)'
+      : 'translate(26px, 10px) rotate(3deg)',
     deckFanned
-      ? 'translate(150px, 28px) rotate(15deg)'
-      : 'translate(70px, 24px) rotate(10deg)',
+      ? 'translate(112px, 20px) rotate(11deg)'
+      : 'translate(52px, 18px) rotate(7deg)',
     deckFanned
-      ? 'translate(210px, 42px) rotate(21deg)'
-      : 'translate(98px, 34px) rotate(14deg)',
+      ? 'translate(168px, 32px) rotate(17deg)'
+      : 'translate(78px, 28px) rotate(11deg)',
+    deckFanned
+      ? 'translate(224px, 46px) rotate(22deg)'
+      : 'translate(104px, 38px) rotate(15deg)',
   ];
 
   return (

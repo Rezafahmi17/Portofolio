@@ -94,6 +94,8 @@ export const PORTFOLIO_DATA = {
     { name: "Next.js", category: "Full-Stack Web" },
     { name: "Vite", category: "Frontend" },
     { name: "Tailwind CSS", category: "Frontend" },
+    { name: "Flutter", category: "Mobile App" },
+    { name: "Dart", category: "Mobile App" },
     { name: "PHP", category: "Frontend / Backend" },
     { name: "Node.js", category: "Backend" },
     { name: "Express", category: "Backend" },
@@ -127,6 +129,20 @@ export const PORTFOLIO_DATA = {
       category: "Featured Web Project",
       description:
         "Portal kemahasiswaan terpusat berbasis Multi-Tenant untuk mengelola kepengurusan, program kerja, proposal, anggaran keuangan, LPJ, inventaris, dan Audit Log SHA-256 pada 8 Jurusan & 43 Prodi Polinela (Hak Cipta Kemenkumham No. 001584450).",
+    },
+    {
+      slug: "jekpol-polinela",
+      title: "JEKPOL — Aplikasi Pemesanan Ojek Politeknik Negeri Lampung",
+      category: "Featured Mobile Project",
+      description:
+        "Aplikasi mobile pemesanan ojek online khusus mahasiswa Polinela berbasis Flutter (Dart), PHP REST API, MySQL Atomic Locks, dan Google Maps API (Localhost · Hak Cipta Kemenkumham No. 001671659).",
+    },
+    {
+      slug: "hak-cipta-jekpol",
+      title: "Surat Pencatatan Hak Cipta JEKPOL Polinela (Kemenkumham RI)",
+      category: "Hak Cipta Resmi DJKI",
+      description:
+        "Surat Pencatatan Hak Cipta resmi dari Kementerian Hukum RI (DJKI No. 001671659 / EC002026253690) kategori Program Komputer dengan Reza Fahmi Alkhamdani sebagai Pencipta & Pemegang Hak Cipta.",
     },
     {
       slug: "hak-cipta-sim-ormawa",
