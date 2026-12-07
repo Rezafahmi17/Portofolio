@@ -66,7 +66,7 @@ export const HERO_STICKERS = [
   {
     id: 'sticker-verified',
     type: 'pill-stamp',
-    label: '26+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
+    label: '27+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
     bg: '#F6F5F0',
     fg: '#121212',
     accent: '#FF3B00',
@@ -144,12 +144,12 @@ export const BACKSTAGE_INSTRUMENTS = [
   },
 ];
 
-// 9 Curated Flagship Case Studies (All 5 Real Web Projects + 3 Verified AI/Cloud Specializations)
+// 10 Curated Flagship Case Studies (All 5 Real Web Projects + 3 Verified AI/Cloud Specializations)
 export const SELECTED_WORKS = [
   {
     id: 'work-01',
     number: '01',
-    total: '09',
+    total: '10',
     slug: 'sim-ormawa-hmj',
     title: 'SIM ORMAWA, HMJ & HIMA — Politeknik Negeri Lampung',
     shortTitle: 'SIM ORMAWA POLINELA',
@@ -259,7 +259,7 @@ export const SELECTED_WORKS = [
   {
     id: 'work-02',
     number: '02',
-    total: '09',
+    total: '10',
     slug: 'jekpol-polinela',
     title: 'JEKPOL — Aplikasi Pemesanan Ojek Politeknik Negeri Lampung',
     shortTitle: 'JEKPOL POLINELA',
@@ -375,7 +375,73 @@ export const SELECTED_WORKS = [
   {
     id: 'work-03',
     number: '03',
-    total: '09',
+    total: '10',
+    slug: 'venueconnect',
+    title: 'VenueConnect Polinela — Sistem Reservasi & Penyewaan Gedung Kampus',
+    shortTitle: 'VENUECONNECT POLINELA',
+    ticketTitle: 'VENUECONNECT',
+    category: 'Campus Facility & Booking SaaS',
+    creativeField: 'Full-Stack Reservation, PostgreSQL GiST Lock & RBAC',
+    year: '2026',
+    duration: 'Nov 2026 · Production Live (HTTPS)',
+    client: 'Politeknik Negeri Lampung (Rumah Tangga, BLU & Penjaga Gedung)',
+    role: 'Full-Stack Web Developer',
+    deliverables: [
+      'Katalog 15 Gedung & Kalender Real-Time',
+      'Anti-Bentrok Database (PostgreSQL btree_gist)',
+      '5-Role RBAC (Pemohon, Admin, Approver, BLU, Penjaga Gedung)',
+      'Verifikasi Pembayaran BLU, Handover Kunci & Ekspor PDF/Excel',
+    ],
+    toolBadges: ['NX', 'PG', 'SSL'],
+    ticketBg: '#0EA5E9',
+    ticketFg: '#121212',
+    ticketTextLight: false,
+    gridMode: 'full-12',
+    heroImg: '/hackathon-base/venueconnect-polinela.webp',
+    galleryImgs: [
+      {
+        src: '/hackathon-base/venueconnect-polinela.webp',
+        caption: 'Halaman utama VenueConnect Polinela: Pencarian cepat 15 gedung kampus (GSG, Sakura, Gedung CB, Gedung QB), tanggal rencana, dan kapasitas minimum.',
+      },
+    ],
+    tagline:
+      'Sistem Informasi Reservasi, Peminjaman Internal (Mahasiswa/Dosen/Teknisi), dan Penyewaan Fasilitas & Gedung Politeknik Negeri Lampung berbasis Next.js 16, React 19, Prisma 7, dan PostgreSQL dengan pencegahan jadwal bentrok di level database.',
+    challenge:
+      'Pengelolaan peminjaman internal maupun penyewaan eksternal 15 gedung dan fasilitas kampus Polinela kerap terkendala jadwal bentrok, alur persetujuan lintas unit (Rumah Tangga, Approver, BLU, dan Penjaga Gedung) yang masih manual, serta minimnya rekap analitik terpusat.',
+    solution:
+      "Membangun platform VenueConnect dengan Frontend dan Backend API Next.js 16 terpisah di balik Nginx Reverse Proxy + SSL Let's Encrypt. Menggunakan constraint PostgreSQL EXCLUDE USING gist (btree_gist) agar dua reservasi pada gedung dan rentang waktu sama mustahil tersimpan bersamaan, Better Auth 1.7 untuk RBAC 5 peran, penyimpanan dokumen privat, serta rekap analitik ekspor PDF & Excel 3 sheet.",
+    features: [
+      'Katalog 15 Gedung & Kalender Real-Time: Telusuri kapasitas, fasilitas, dan jadwal terpakai/pemeliharaan gedung kampus (GSG, Sakura, Gedung CB, QB, dll.) dengan zona waktu Asia/Jakarta.',
+      'Anti-Bentrok Level Database (btree_gist): PostgreSQL EXCLUDE USING gist menjamin zero double-booking secara atomik di tingkat database.',
+      'Alur Terintegrasi Peminjaman & Sewa (5 Role RBAC): Mendukung jalur Mahasiswa (gratis + proposal PDF), Dosen/Teknisi, dan Umum (sewa berbayar tarif otomatis BLU), lengkap dengan Admin, Approver, Verifikator BLU, dan Penjaga Gedung.',
+      'Serah-Terima & Pengembalian Kunci: Pencatatan check-in/check-out kondisi fasilitas oleh Penjaga Gedung sebelum transaksi dinyatakan selesai.',
+      'Analitik Pemakaian & Ekspor PDF/Excel (.xlsx): Grafik tren pemesanan mingguan/bulanan/tahunan serta ekspor rekap 3 sheet (Ringkasan, Rekap Per Gedung, Detail Transaksi).',
+      'Live HTTPS Production di veneuconnect.web.id (Nginx + PM2 + PostgreSQL + Cron Job auto-expire & backup harian) dan source code di github.com/tegokkk/venueconnect.',
+    ],
+    impact: [
+      'Menyatukan alur peminjaman internal sivitas akademika dan penyewaan masyarakat umum Polinela dalam satu portal transparan bebas bentrok.',
+      'Menjamin keamanan berkas proposal, identitas KTM, dan bukti transfer melalui otorisasi sesi privat.',
+      'Berjalan penuh di produksi HTTPS (veneuconnect.web.id) dengan arsitektur VPS, Nginx Reverse Proxy, PM2, dan PostgreSQL.',
+    ],
+    stack: [
+      'Next.js 16',
+      'React 19',
+      'Tailwind CSS 4',
+      'Better Auth 1.7',
+      'Prisma 7',
+      'PostgreSQL (btree_gist)',
+      'ExcelJS / PDF',
+      'Nginx + PM2 + SSL',
+    ],
+    links: {
+      live: 'https://veneuconnect.web.id/',
+      github: 'https://github.com/tegokkk/venueconnect',
+    },
+  },
+  {
+    id: 'work-04',
+    number: '04',
+    total: '10',
     slug: 'kasirin',
     title: 'Kasirin — Aplikasi Kasir & Multi-Tenant Commerce',
     shortTitle: 'KASIRIN COMMERCE',
@@ -441,9 +507,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-04',
-    number: '04',
-    total: '09',
+    id: 'work-05',
+    number: '05',
+    total: '10',
     slug: 'tokotrif',
     title: 'TokoTrif (KampusBalik) — Marketplace Multi-Toko COD Kampus',
     shortTitle: 'KAMPUSBALIK COD',
@@ -511,9 +577,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-05',
-    number: '05',
-    total: '09',
+    id: 'work-06',
+    number: '06',
+    total: '10',
     slug: 'kopi-nusantara',
     title: 'Kopi Nusantara — QR Ordering & Tracking',
     shortTitle: 'KOPI NUSANTARA',
@@ -582,9 +648,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-06',
-    number: '06',
-    total: '09',
+    id: 'work-07',
+    number: '07',
+    total: '10',
     slug: 'portfolio-website-smanrp',
     title: 'SMA N 1 Rajabasa Permai Plus — Website Sekolah',
     shortTitle: 'SMAN 1 RP PLUS',
@@ -652,9 +718,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-07',
-    number: '07',
-    total: '09',
+    id: 'work-08',
+    number: '08',
+    total: '10',
     slug: 'skillsbuild-ai-agents',
     title: 'AI Agents & Hermes Telegram/WhatsApp Bot',
     shortTitle: 'AI & HERMES BOT',
@@ -714,9 +780,9 @@ export const SELECTED_WORKS = [
     links: {},
   },
   {
-    id: 'work-08',
-    number: '08',
-    total: '09',
+    id: 'work-09',
+    number: '09',
+    total: '10',
     slug: 'backend-js-dicoding',
     title: 'Back-End Node.js/Express & AWS Cloud',
     shortTitle: 'BACKEND & AWS',
@@ -765,9 +831,9 @@ export const SELECTED_WORKS = [
     links: {},
   },
   {
-    id: 'work-09',
-    number: '09',
-    total: '09',
+    id: 'work-10',
+    number: '10',
+    total: '10',
     slug: 'ibm-granite-credly',
     title: 'IBM Granite Data Intelligence',
     shortTitle: 'IBM GRANITE AI',
@@ -829,21 +895,21 @@ export const SERVICES_SETLIST = [
     tags: ['HTML & CSS', 'React + Vite', 'Tailwind CSS', 'PHP'],
   },
   {
-    number: '03',
+    number: '04',
     title: 'Backend API, JWT & Multi-Tenant',
     summary:
       'Arsitektur server Node.js & Express dengan autentikasi JWT, sistem CRUD panel admin, serta isolasi data Multi-Tenant berjenjang.',
     tags: ['Node.js', 'Express', 'JWT Auth', 'Multi-Tenant'],
   },
   {
-    number: '04',
+    number: '05',
     title: 'Multi-Database & Administration',
     summary:
       'Perancangan skema relasional, query terstruktur, manajemen data aplikasi, serta pelaporan menggunakan MySQL, SQL Server, Supabase, & MS Office.',
     tags: ['MySQL', 'SQL Server', 'Supabase', 'MS Office'],
   },
   {
-    number: '05',
+    number: '06',
     title: 'Cloud Deployment & Real-Time',
     summary:
       'Deployment aplikasi web produksi dengan Vercel, Netlify, AWS Cloud, komunikasi real-time Socket.IO, serta manajemen proyek terstruktur.',
@@ -859,6 +925,13 @@ export const EXPERIENCE_TIMELINE = [
     org: 'UKM Olahraga · Politeknik Negeri Lampung',
     detail:
       'Melakukan pengembangan, pengawasan, dan evaluasi terhadap divisi-divisi UKM Olahraga, memberikan arahan kepada kepala & anggota divisi, serta memimpin sebagai Ketua Pelaksana turnamen DIREKTUR CUP Se-Lampung dengan kerja sama tim yang solid.',
+  },
+  {
+    period: 'NOV 2026',
+    role: 'Full-Stack Web Developer — VenueConnect Polinela (Reservasi Gedung)',
+    org: 'veneuconnect.web.id · Next.js 16 · Prisma 7 · PostgreSQL',
+    detail:
+      'Membangun sistem informasi peminjaman dan penyewaan 15 gedung kampus Polinela dengan kalender real-time, anti-bentrok PostgreSQL (btree_gist), 5-role RBAC (Pemohon, Rumah Tangga, Approver, BLU, Penjaga Gedung), handover kunci, serta ekspor analitik PDF & Excel.',
   },
   {
     period: 'DES 2026',
@@ -1029,7 +1102,7 @@ export const STACK_MATRIX = [
   },
 ];
 
-// Complete Playground / Archive Vault (26 Verified Projects, Certificates & Hak Cipta)
+// Complete Playground / Archive Vault (27 Verified Projects, Certificates & Hak Cipta)
 export const PLAYGROUND_ARCHIVE = [
   {
     slug: 'sim-ormawa-hmj',
@@ -1110,6 +1183,16 @@ export const PLAYGROUND_ARCHIVE = [
     img: '/hackathon-base/tokotrif-kampusbalik.png',
     accent: '#2563EB',
     code: 'WEB-05',
+  },
+  {
+    slug: 'venueconnect',
+    title: 'VenueConnect Polinela — Reservasi & Penyewaan Gedung Kampus',
+    category: 'WEB APPS',
+    issuer: 'Next.js 16 · Prisma 7 · PostgreSQL (HTTPS)',
+    year: '2026',
+    img: '/hackathon-base/venueconnect-polinela.webp',
+    accent: '#0EA5E9',
+    code: 'WEB-06',
   },
   {
     slug: 'hermes-ai-telegram-whatsapp',

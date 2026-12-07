@@ -207,6 +207,14 @@ export const PROJECT_META = [
     color: "bg-emerald-700",
     img: "/certificates/hak-cipta-jekpol-polinela.webp",
   },
+  {
+    id: 26,
+    slug: "venueconnect",
+    title: "VenueConnect Polinela — Reservasi Gedung Kampus",
+    category: "Featured Web Project",
+    color: "bg-sky-500",
+    img: "/hackathon-base/venueconnect-polinela.webp",
+  },
 ];
 
 export const PROJECT_META_BY_SLUG = PROJECT_META.reduce((accumulator, item) => {

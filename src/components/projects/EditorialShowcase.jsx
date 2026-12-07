@@ -65,35 +65,38 @@ export default function EditorialShowcase({ onSelectWork }) {
     };
   }, [viewMode]);
 
-  // Stacked 9-Ticket Deck Fan Transforms (Screenshot 3 Reference)
+  // Stacked 10-Ticket Deck Fan Transforms (Screenshot 3 Reference)
   const fanTransforms = [
     deckFanned
-      ? 'translate(-224px, -56px) rotate(-22deg)'
-      : 'translate(-104px, -42px) rotate(-15deg)',
+      ? 'translate(-234px, -58px) rotate(-23deg)'
+      : 'translate(-108px, -44px) rotate(-16deg)',
     deckFanned
-      ? 'translate(-168px, -40px) rotate(-17deg)'
-      : 'translate(-78px, -30px) rotate(-11deg)',
+      ? 'translate(-182px, -44px) rotate(-18deg)'
+      : 'translate(-84px, -32px) rotate(-12deg)',
     deckFanned
-      ? 'translate(-112px, -24px) rotate(-11deg)'
-      : 'translate(-52px, -18px) rotate(-7deg)',
+      ? 'translate(-130px, -28px) rotate(-13deg)'
+      : 'translate(-60px, -20px) rotate(-8deg)',
     deckFanned
-      ? 'translate(-56px, -8px) rotate(-5deg)'
-      : 'translate(-26px, -6px) rotate(-3deg)',
+      ? 'translate(-78px, -14px) rotate(-8deg)'
+      : 'translate(-36px, -10px) rotate(-4deg)',
     deckFanned
-      ? 'translate(0px, 0px) rotate(0deg)'
-      : 'translate(0px, 2px) rotate(0deg)',
+      ? 'translate(-26px, -4px) rotate(-3deg)'
+      : 'translate(-12px, -2px) rotate(-1deg)',
     deckFanned
-      ? 'translate(56px, 8px) rotate(5deg)'
-      : 'translate(26px, 10px) rotate(3deg)',
+      ? 'translate(26px, 4px) rotate(3deg)'
+      : 'translate(12px, 4px) rotate(2deg)',
     deckFanned
-      ? 'translate(112px, 20px) rotate(11deg)'
-      : 'translate(52px, 18px) rotate(7deg)',
+      ? 'translate(78px, 14px) rotate(8deg)'
+      : 'translate(36px, 12px) rotate(5deg)',
     deckFanned
-      ? 'translate(168px, 32px) rotate(17deg)'
-      : 'translate(78px, 28px) rotate(11deg)',
+      ? 'translate(130px, 26px) rotate(13deg)'
+      : 'translate(60px, 22px) rotate(9deg)',
     deckFanned
-      ? 'translate(224px, 46px) rotate(22deg)'
-      : 'translate(104px, 38px) rotate(15deg)',
+      ? 'translate(182px, 38px) rotate(18deg)'
+      : 'translate(84px, 32px) rotate(13deg)',
+    deckFanned
+      ? 'translate(234px, 50px) rotate(23deg)'
+      : 'translate(108px, 42px) rotate(16deg)',
   ];
 
   return (

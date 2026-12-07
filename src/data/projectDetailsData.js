@@ -964,4 +964,49 @@ export const PROJECT_DETAILS_DATA = {
       hakCiptaPdf: "/certificates/hak-cipta-jekpol-polinela.pdf",
     },
   },
+  "venueconnect": {
+    title: "VenueConnect Polinela — Sistem Reservasi & Penyewaan Gedung Kampus",
+    category: "Campus Facility Reservation & Booking System",
+    heroImg: "/hackathon-base/venueconnect-polinela.webp",
+    tagline:
+      "Sistem Informasi Reservasi, Peminjaman Internal, dan Penyewaan 15 Fasilitas & Gedung Politeknik Negeri Lampung berbasis Next.js 16, React 19, Prisma 7, dan PostgreSQL dengan kalender ketersediaan real-time bebas bentrok.",
+    year: "2026",
+    kicker: "Politeknik Negeri Lampung · Production Live (HTTPS)",
+    featuresTitle: "Fitur Utama & Arsitektur Sistem",
+    impactTitle: "Dampak Operasional & Implementasi",
+    stackTitle: "Tech Stack & Infrastruktur",
+    galleryImgs: [
+      {
+        src: "/hackathon-base/venueconnect-polinela.webp",
+        caption: "Halaman utama VenueConnect Polinela (veneuconnect.web.id) untuk pencarian gedung, tanggal, dan kapasitas minimum.",
+      },
+    ],
+    stack: [
+      "Next.js 16 (Turbopack)",
+      "React 19",
+      "Tailwind CSS 4",
+      "Better Auth 1.7",
+      "Prisma 7",
+      "PostgreSQL (btree_gist)",
+      "Nginx + PM2 + SSL",
+      "PDF & Excel Export",
+    ],
+    features: [
+      "Katalog 15 Gedung & Kalender Real-Time: Penelusuran kapasitas, fasilitas, dan jadwal terpakai berbasis FullCalendar (Asia/Jakarta).",
+      "Pencegahan Jadwal Bentrok Level Database: Menggunakan constraint PostgreSQL EXCLUDE USING gist (btree_gist) agar reservasi bentrok mustahil tersimpan.",
+      "5-Role RBAC Terintegrasi: Pemohon (Mahasiswa, Dosen/Teknisi, Umum), Pengelola Rumah Tangga (ADMIN), APPROVER, Verifikator Pembayaran BLU, dan Penjaga Gedung.",
+      "Verifikasi Pembayaran BLU & Serah-Terima Kunci: Kalkulasi tarif sewa otomatis, upload bukti bayar privat, check-in/check-out kunci fasilitas.",
+      "Analitik & Ekspor Laporan Resmi: Grafik tren penggunaan gedung (mingguan/bulanan/tahunan) beserta ekspor PDF dan Excel (.xlsx) 3 sheet.",
+      "Live Production HTTPS di veneuconnect.web.id dengan arsitektur Frontend (:3000) & Backend API (:3001) di balik Nginx + PM2.",
+    ],
+    impact: [
+      "Menyatukan proses peminjaman sivitas akademika dan penyewaan eksternal masyarakat umum secara transparan.",
+      "Menghilangkan risiko double-booking gedung melalui proteksi constraint eksklusi di database PostgreSQL.",
+      "Menjaga privasi dokumen proposal PDF, KTM, dan bukti transfer melalui akses terotorisasi sesi.",
+    ],
+    links: {
+      live: "https://veneuconnect.web.id/",
+      github: "https://github.com/tegokkk/venueconnect",
+    },
+  },
 };

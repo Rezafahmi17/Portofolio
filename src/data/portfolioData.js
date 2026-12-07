@@ -25,6 +25,14 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
+      title: "VenueConnect Polinela — Sistem Reservasi & Penyewaan Gedung Kampus",
+      period: "Nov 2026",
+      description: [
+        "Membangun platform reservasi, peminjaman internal, dan penyewaan 15 gedung kampus Polinela berbasis Next.js 16, React 19, Prisma 7, dan PostgreSQL.",
+        "Dilengkapi anti-bentrok jadwal PostgreSQL (btree_gist), 5-role RBAC (Pemohon, Rumah Tangga, Approver, BLU, Penjaga Gedung), handover kunci, serta ekspor analitik PDF & Excel.",
+      ],
+    },
+    {
       title: "TokoTrif (KampusBalik) — Marketplace Multi-Toko COD Kampus",
       period: "Nov 2026",
       description: [
@@ -164,6 +172,13 @@ export const PORTFOLIO_DATA = {
       category: "IT Network & System Administration Competition",
       description:
         "Sertifikat Kepesertaan ITNSA Competition (University Student Category) pada ajang kompetisi nasional ITechno Cup 2026 yang diselenggarakan oleh HIMATIK Politeknik Negeri Jakarta.",
+    },
+    {
+      slug: "venueconnect",
+      title: "VenueConnect Polinela — Sistem Reservasi & Penyewaan Gedung Kampus",
+      category: "Featured Web Project",
+      description:
+        "Portal reservasi, peminjaman internal, dan penyewaan 15 gedung kampus Politeknik Negeri Lampung (Next.js 16, React 19, Prisma 7, PostgreSQL btree_gist) dengan 5-role RBAC dan ekspor PDF/Excel.",
     },
     {
       slug: "tokotrif",
