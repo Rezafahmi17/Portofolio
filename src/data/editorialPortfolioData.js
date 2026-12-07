@@ -861,6 +861,13 @@ export const EXPERIENCE_TIMELINE = [
       'Melakukan pengembangan, pengawasan, dan evaluasi terhadap divisi-divisi UKM Olahraga, memberikan arahan kepada kepala & anggota divisi, serta memimpin sebagai Ketua Pelaksana turnamen DIREKTUR CUP Se-Lampung dengan kerja sama tim yang solid.',
   },
   {
+    period: 'DES 2026',
+    role: 'Mobile & Backend Developer — JEKPOL (Aplikasi Ojek Polinela)',
+    org: 'Flutter · PHP REST API · Google Maps · Hak Cipta No. 001671659',
+    detail:
+      'Membangun aplikasi mobile pemesanan ojek kampus Polinela berbasis Flutter (Dart), PHP REST API, MySQL Atomic Locks (FOR UPDATE), dan Google Maps API (tarif otomatis & pelacakan) dengan 4 role akses serta pencatatan Hak Cipta resmi Kemenkumham RI No. 001671659.',
+  },
+  {
     period: 'SEP 2026 – NOV 2026',
     role: 'Full-Stack Systems Developer — SIM ORMAWA, HMJ & HIMA Politeknik Negeri Lampung',
     org: 'sim-ormawa-polinela.vercel.app · 8 Jurusan & 43 Prodi',
