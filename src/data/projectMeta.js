@@ -215,6 +215,14 @@ export const PROJECT_META = [
     color: "bg-sky-500",
     img: "/hackathon-base/venueconnect-polinela.webp",
   },
+  {
+    id: 27,
+    slug: "simkos",
+    title: "SIMKOS — Manajemen Kos & Kontrakan",
+    category: "Featured Web Project",
+    color: "bg-blue-700",
+    img: "/hackathon-base/simkos-landing.webp",
+  },
 ];
 
 export const PROJECT_META_BY_SLUG = PROJECT_META.reduce((accumulator, item) => {

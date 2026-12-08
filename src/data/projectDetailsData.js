@@ -1009,4 +1009,57 @@ export const PROJECT_DETAILS_DATA = {
       github: "https://github.com/tegokkk/venueconnect",
     },
   },
+  "simkos": {
+    title: "SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan",
+    category: "Property & Boarding House Management System",
+    heroImg: "/hackathon-base/simkos-landing.webp",
+    tagline:
+      "Aplikasi web full-stack Manajemen Kosan & Kontrakan berbasis Next.js 14 (App Router), Node.js Express REST API, dan MySQL dengan 3 role RBAC, pantau okupansi kamar, booking anti-bentrok, chat penyewa, dan notifikasi email otomatis (Localhost Dev).",
+    year: "2026",
+    kicker: "Full-Stack Property Platform · Next.js 14 + Express + MySQL",
+    featuresTitle: "Fitur Utama & Arsitektur SIMKOS",
+    impactTitle: "Nilai Operasional & Implementasi Teknis",
+    stackTitle: "Tech Stack",
+    galleryImgs: [
+      {
+        src: "/hackathon-base/simkos-landing.webp",
+        caption: "Halaman utama SIMKOS dengan filter pencarian multi-kriteria (tipe, kota, harga, ketersediaan) dan katalog properti.",
+      },
+      {
+        src: "/hackathon-base/simkos-dashboard.webp",
+        caption: "Dashboard Admin Tenan: Statistik properti, kamar terisi vs kosong, tingkat okupansi, pengaduan fasilitas, dan tren pendapatan 6 bulan.",
+      },
+      {
+        src: "/hackathon-base/simkos-login.webp",
+        caption: "Halaman login terpisah untuk Penyewa dan Admin / Pengelola dengan autentikasi JWT & bcrypt.",
+      },
+    ],
+    stack: [
+      "Next.js 14",
+      "React",
+      "Node.js",
+      "Express.js",
+      "MySQL (mysql2)",
+      "JWT & bcrypt",
+      "Multer",
+      "Nodemailer",
+      "Google Maps",
+      "Localhost / XAMPP",
+    ],
+    features: [
+      "3 Role RBAC Lengkap: Super Admin (verifikasi & moderasi akun tenan), Admin Tenan (kelola properti, kamar, transaksi, pengaduan & chat), dan Customer (eksplorasi katalog, pesan kamar & transaksi).",
+      "Pencarian & Filter Multi-Kriteria: Filter berdasarkan nama/alamat, tipe hunian (Kos/Kontrakan), kota, harga maksimal, dan status ketersediaan beserta koordinat Google Maps & kontak WhatsApp.",
+      "Dashboard Okupansi & Analitik Pendapatan: Pantau kamar terisi vs kosong, pesanan menunggu, pengaduan terbuka, persentase okupansi, dan grafik tren pendapatan 6 bulan.",
+      "Booking Anti-Bentrok & Kwitansi Cetak: Validasi bentrok pemesanan, unggah bukti bayar tervalidasi (Multer), konfirmasi pembayaran, dan cetak kwitansi transaksi.",
+      "Chat Penyewa & Pengaduan Fasilitas Otomatis: Fitur chat in-app, pelacakan status pengaduan (baru/diproses/selesai), dan pengiriman email otomatis melalui Nodemailer.",
+    ],
+    impact: [
+      "Mempermudah pengelola kos dan kontrakan memantau ketersediaan unit, transaksi sewa, dan keluhan fasilitas dalam satu dashboard terpusat.",
+      "Meningkatkan kepercayaan pencari hunian melalui informasi foto asli, ulasan/rating, lokasi peta akurat, dan komunikasi langsung dengan pengelola.",
+      "Tersedia lengkap di GitHub (github.com/Rezafahmi17/kos-kontrakanku) dengan skrip setup database otomatis.",
+    ],
+    links: {
+      github: "https://github.com/Rezafahmi17/kos-kontrakanku",
+    },
+  },
 };

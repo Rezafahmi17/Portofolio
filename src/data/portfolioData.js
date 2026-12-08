@@ -25,6 +25,14 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
+      title: "SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan",
+      period: "Des 2026",
+      description: [
+        "Membangun platform manajemen kos & kontrakan terpisah dengan Next.js 14 (App Router), Express REST API, dan MySQL dengan 3 role RBAC (Super Admin, Admin Tenan, Customer).",
+        "Dilengkapi pencarian multi-filter & Google Maps, pantau okupansi kamar, booking anti-bentrok, upload bukti bayar & kwitansi cetak, chat penyewa, serta pengaduan fasilitas ke email (Nodemailer).",
+      ],
+    },
+    {
       title: "VenueConnect Polinela — Sistem Reservasi & Penyewaan Gedung Kampus",
       period: "Nov 2026",
       description: [
@@ -172,6 +180,13 @@ export const PORTFOLIO_DATA = {
       category: "IT Network & System Administration Competition",
       description:
         "Sertifikat Kepesertaan ITNSA Competition (University Student Category) pada ajang kompetisi nasional ITechno Cup 2026 yang diselenggarakan oleh HIMATIK Politeknik Negeri Jakarta.",
+    },
+    {
+      slug: "simkos",
+      title: "SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan",
+      category: "Featured Web Project",
+      description:
+        "Platform manajemen kos dan kontrakan full-stack (Next.js 14, Express REST API, MySQL, JWT, Multer, Nodemailer) dengan 3 role RBAC, pantau okupansi, booking anti-bentrok, chat penyewa, dan analitik pendapatan.",
     },
     {
       slug: "venueconnect",

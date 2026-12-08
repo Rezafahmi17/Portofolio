@@ -66,7 +66,7 @@ export const HERO_STICKERS = [
   {
     id: 'sticker-verified',
     type: 'pill-stamp',
-    label: '27+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
+    label: '28+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
     bg: '#F6F5F0',
     fg: '#121212',
     accent: '#FF3B00',
@@ -144,12 +144,12 @@ export const BACKSTAGE_INSTRUMENTS = [
   },
 ];
 
-// 10 Curated Flagship Case Studies (All 5 Real Web Projects + 3 Verified AI/Cloud Specializations)
+// 11 Curated Flagship Case Studies (All 5 Real Web Projects + 3 Verified AI/Cloud Specializations)
 export const SELECTED_WORKS = [
   {
     id: 'work-01',
     number: '01',
-    total: '10',
+    total: '11',
     slug: 'sim-ormawa-hmj',
     title: 'SIM ORMAWA, HMJ & HIMA — Politeknik Negeri Lampung',
     shortTitle: 'SIM ORMAWA POLINELA',
@@ -259,7 +259,7 @@ export const SELECTED_WORKS = [
   {
     id: 'work-02',
     number: '02',
-    total: '10',
+    total: '11',
     slug: 'jekpol-polinela',
     title: 'JEKPOL — Aplikasi Pemesanan Ojek Politeknik Negeri Lampung',
     shortTitle: 'JEKPOL POLINELA',
@@ -375,7 +375,7 @@ export const SELECTED_WORKS = [
   {
     id: 'work-03',
     number: '03',
-    total: '10',
+    total: '11',
     slug: 'venueconnect',
     title: 'VenueConnect Polinela — Sistem Reservasi & Penyewaan Gedung Kampus',
     shortTitle: 'VENUECONNECT POLINELA',
@@ -441,7 +441,83 @@ export const SELECTED_WORKS = [
   {
     id: 'work-04',
     number: '04',
-    total: '10',
+    total: '11',
+    slug: 'simkos',
+    title: 'SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan',
+    shortTitle: 'SIMKOS PROPERTY',
+    ticketTitle: 'SIMKOS APP',
+    category: 'Property & Rental Management',
+    creativeField: 'Full-Stack Multi-Role Property Management & Booking',
+    year: '2026',
+    duration: 'Des 2026 · Localhost Dev',
+    client: 'Pengelola Kos, Kontrakan & Penyewa (Multi-Tenan)',
+    role: 'Full-Stack Web Developer',
+    deliverables: [
+      'Katalog Hunian Multi-Filter & Integrasi Google Maps',
+      '3-Role RBAC (Super Admin, Admin Tenan & Customer)',
+      'Pantau Okupansi Kamar, Booking Anti-Bentrok & Kwitansi Cetak',
+      'Chat Penyewa, Pengaduan Fasilitas & Notifikasi Email Otomatis',
+    ],
+    toolBadges: ['NX', 'EX', 'SQL'],
+    ticketBg: '#1D4ED8',
+    ticketFg: '#F6F5F0',
+    ticketTextLight: true,
+    gridMode: 'left-7',
+    heroImg: '/hackathon-base/simkos-landing.webp',
+    galleryImgs: [
+      {
+        src: '/hackathon-base/simkos-landing.webp',
+        caption: 'Halaman utama SIMKOS: Pencarian & filter hunian berdasarkan nama/alamat, tipe (Kos/Kontrakan), kota, harga maksimal, dan status ketersediaan.',
+      },
+      {
+        src: '/hackathon-base/simkos-dashboard.webp',
+        caption: 'Dashboard Admin Tenan: Monitoring properti, total kamar terisi vs kosong, pesanan menunggu, pengaduan fasilitas, tingkat okupansi, dan tren pendapatan 6 bulan.',
+      },
+      {
+        src: '/hackathon-base/simkos-login.webp',
+        caption: 'Halaman autentikasi terpisah untuk Penyewa dan Admin / Pengelola berbasis JWT & bcrypt.',
+      },
+    ],
+    tagline:
+      'Aplikasi web full-stack Sistem Informasi Manajemen Kosan & Kontrakan dengan arsitektur terpisah Next.js 14 dan Express REST API + MySQL — mencakup katalog hunian multi-filter, pantau okupansi kamar, konfirmasi pesanan anti-bentrok, chat penyewa, pengaduan fasilitas via email, hingga analitik pendapatan.',
+    challenge:
+      'Pemilik kos dan kontrakan sering mengelola data kamar kosong/terisi, pembayaran sewa, bukti transfer, serta keluhan kerusakan fasilitas secara manual melalui chat terpisah sehingga rawan bentrok pemesanan dan sulit memantau tingkat okupansi maupun omzet.',
+    solution:
+      'Membangun SIMKOS dengan struktur frontend Next.js 14 (App Router) dan backend Node.js + Express REST API + MySQL (mysql2, JWT, bcrypt, multer, nodemailer) yang memisahkan peran Super Admin, Admin Tenan, dan Customer. Dilengkapi validasi anti-bentrok pemesanan, upload foto & bukti bayar tervalidasi, kwitansi cetak, pengaduan fasilitas otomatis ke email, serta dashboard statistik okupansi.',
+    features: [
+      '3 Peran Pengguna (RBAC): Super Admin (persetujuan/moderasi akun tenan), Admin Tenan (kelola properti, kamar, transaksi, pengaduan & chat), dan Customer (cari, pesan, chat & transaksi).',
+      'Katalog Hunian & Multi-Filter Presisi: Pencarian kos/kontrakan berdasarkan kata kunci, jenis hunian, kota, batas harga, ketersediaan, lengkap dengan foto asli, fasilitas, koordinat Google Maps, dan tombol WhatsApp.',
+      'Dashboard Statistik Admin Tenan: Pantau jumlah properti, kamar terisi vs kosong, tingkat okupansi hunian, pengaduan terbuka, dan grafik tren pendapatan 6 bulan.',
+      'Booking Anti-Bentrok & Verifikasi Pembayaran: Validasi bentrok pemesanan kamar, upload bukti transfer via Multer, verifikasi pembayaran, serta kwitansi siap cetak.',
+      'Komunikasi & Pengaduan Terintegrasi: Fitur Chat Penyewa in-app, koordinasi cepat WhatsApp, pelaporan pengaduan fasilitas (baru/diproses/selesai) dengan notifikasi email otomatis melalui Nodemailer.',
+      'Ulasan, Rating & Keamanan: Sistem ulasan penyewa, notifikasi in-app, autentikasi JWT + hashing bcrypt, serta validasi ukuran & tipe unggahan berkas.',
+      'Source code lengkap tersedia di GitHub (github.com/Rezafahmi17/kos-kontrakanku) — berjalan pada environment lokal (localhost / XAMPP).',
+    ],
+    impact: [
+      'Mendigitalkan operasional pemilik kos dan kontrakan dari pencarian kamar, booking, verifikasi pembayaran, hingga penanganan keluhan fasilitas.',
+      'Mencegah bentrok pemesanan kamar sekaligus memberikan transparansi tingkat okupansi dan pendapatan bulanan secara real-time.',
+      'Menunjukkan penerapan arsitektur full-stack terpisah Next.js 14 + Express REST API + MySQL yang bersih, aman, dan siap dikembangkan ke produksi.',
+    ],
+    stack: [
+      'Next.js 14',
+      'React',
+      'Node.js',
+      'Express.js',
+      'MySQL (mysql2)',
+      'JWT & bcrypt',
+      'Multer',
+      'Nodemailer',
+      'Google Maps',
+      'Localhost / XAMPP',
+    ],
+    links: {
+      github: 'https://github.com/Rezafahmi17/kos-kontrakanku',
+    },
+  },
+  {
+    id: 'work-05',
+    number: '05',
+    total: '11',
     slug: 'kasirin',
     title: 'Kasirin — Aplikasi Kasir & Multi-Tenant Commerce',
     shortTitle: 'KASIRIN COMMERCE',
@@ -507,9 +583,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-05',
-    number: '05',
-    total: '10',
+    id: 'work-06',
+    number: '06',
+    total: '11',
     slug: 'tokotrif',
     title: 'TokoTrif (KampusBalik) — Marketplace Multi-Toko COD Kampus',
     shortTitle: 'KAMPUSBALIK COD',
@@ -577,9 +653,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-06',
-    number: '06',
-    total: '10',
+    id: 'work-07',
+    number: '07',
+    total: '11',
     slug: 'kopi-nusantara',
     title: 'Kopi Nusantara — QR Ordering & Tracking',
     shortTitle: 'KOPI NUSANTARA',
@@ -648,9 +724,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-07',
-    number: '07',
-    total: '10',
+    id: 'work-08',
+    number: '08',
+    total: '11',
     slug: 'portfolio-website-smanrp',
     title: 'SMA N 1 Rajabasa Permai Plus — Website Sekolah',
     shortTitle: 'SMAN 1 RP PLUS',
@@ -718,9 +794,9 @@ export const SELECTED_WORKS = [
     },
   },
   {
-    id: 'work-08',
-    number: '08',
-    total: '10',
+    id: 'work-09',
+    number: '09',
+    total: '11',
     slug: 'skillsbuild-ai-agents',
     title: 'AI Agents & Hermes Telegram/WhatsApp Bot',
     shortTitle: 'AI & HERMES BOT',
@@ -780,9 +856,9 @@ export const SELECTED_WORKS = [
     links: {},
   },
   {
-    id: 'work-09',
-    number: '09',
-    total: '10',
+    id: 'work-10',
+    number: '10',
+    total: '11',
     slug: 'backend-js-dicoding',
     title: 'Back-End Node.js/Express & AWS Cloud',
     shortTitle: 'BACKEND & AWS',
@@ -831,9 +907,9 @@ export const SELECTED_WORKS = [
     links: {},
   },
   {
-    id: 'work-10',
-    number: '10',
-    total: '10',
+    id: 'work-11',
+    number: '11',
+    total: '11',
     slug: 'ibm-granite-credly',
     title: 'IBM Granite Data Intelligence',
     shortTitle: 'IBM GRANITE AI',
@@ -895,21 +971,21 @@ export const SERVICES_SETLIST = [
     tags: ['HTML & CSS', 'React + Vite', 'Tailwind CSS', 'PHP'],
   },
   {
-    number: '04',
+    number: '05',
     title: 'Backend API, JWT & Multi-Tenant',
     summary:
       'Arsitektur server Node.js & Express dengan autentikasi JWT, sistem CRUD panel admin, serta isolasi data Multi-Tenant berjenjang.',
     tags: ['Node.js', 'Express', 'JWT Auth', 'Multi-Tenant'],
   },
   {
-    number: '05',
+    number: '06',
     title: 'Multi-Database & Administration',
     summary:
       'Perancangan skema relasional, query terstruktur, manajemen data aplikasi, serta pelaporan menggunakan MySQL, SQL Server, Supabase, & MS Office.',
     tags: ['MySQL', 'SQL Server', 'Supabase', 'MS Office'],
   },
   {
-    number: '06',
+    number: '07',
     title: 'Cloud Deployment & Real-Time',
     summary:
       'Deployment aplikasi web produksi dengan Vercel, Netlify, AWS Cloud, komunikasi real-time Socket.IO, serta manajemen proyek terstruktur.',
@@ -925,6 +1001,13 @@ export const EXPERIENCE_TIMELINE = [
     org: 'UKM Olahraga · Politeknik Negeri Lampung',
     detail:
       'Melakukan pengembangan, pengawasan, dan evaluasi terhadap divisi-divisi UKM Olahraga, memberikan arahan kepada kepala & anggota divisi, serta memimpin sebagai Ketua Pelaksana turnamen DIREKTUR CUP Se-Lampung dengan kerja sama tim yang solid.',
+  },
+  {
+    period: 'DES 2026',
+    role: 'Full-Stack Web Developer — SIMKOS (Manajemen Kos & Kontrakan)',
+    org: 'Next.js 14 · Express REST API · MySQL (Localhost)',
+    detail:
+      'Membangun sistem informasi manajemen kos & kontrakan dengan 3 role RBAC (Super Admin, Admin Tenan, Customer), pencarian multi-filter & Google Maps, pantau okupansi kamar, booking anti-bentrok, chat penyewa, pengaduan fasilitas ke email (Nodemailer), serta grafik tren pendapatan.',
   },
   {
     period: 'NOV 2026',
@@ -1102,7 +1185,7 @@ export const STACK_MATRIX = [
   },
 ];
 
-// Complete Playground / Archive Vault (27 Verified Projects, Certificates & Hak Cipta)
+// Complete Playground / Archive Vault (28 Verified Projects, Certificates & Hak Cipta)
 export const PLAYGROUND_ARCHIVE = [
   {
     slug: 'sim-ormawa-hmj',
@@ -1193,6 +1276,16 @@ export const PLAYGROUND_ARCHIVE = [
     img: '/hackathon-base/venueconnect-polinela.webp',
     accent: '#0EA5E9',
     code: 'WEB-06',
+  },
+  {
+    slug: 'simkos',
+    title: 'SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan',
+    category: 'WEB APPS',
+    issuer: 'Next.js 14 · Express · MySQL (Localhost)',
+    year: '2026',
+    img: '/hackathon-base/simkos-landing.webp',
+    accent: '#1D4ED8',
+    code: 'WEB-07',
   },
   {
     slug: 'hermes-ai-telegram-whatsapp',
