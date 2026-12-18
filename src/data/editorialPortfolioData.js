@@ -66,7 +66,7 @@ export const HERO_STICKERS = [
   {
     id: 'sticker-verified',
     type: 'pill-stamp',
-    label: '28+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
+    label: '29+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
     bg: '#F6F5F0',
     fg: '#121212',
     accent: '#FF3B00',
@@ -447,23 +447,44 @@ export const SELECTED_WORKS = [
     shortTitle: 'SIMKOS PROPERTY',
     ticketTitle: 'SIMKOS APP',
     category: 'Property & Rental Management',
-    creativeField: 'Full-Stack Multi-Role Property Management & Booking',
+    creativeField: 'Full-Stack Property Management & Booking · Hak Cipta Kemenkumham No. 001700010',
     year: '2026',
-    duration: 'Des 2026 · Production Live',
+    duration: 'Des 2026 · Production Live & Hak Cipta Terdaftar',
     client: 'Pengelola Kos, Kontrakan & Penyewa (Multi-Tenan)',
-    role: 'Full-Stack Web Developer',
+    role: 'Full-Stack Web Developer · Pencipta & Pemegang Hak Cipta Resmi',
     deliverables: [
+      'Surat Pencatatan Hak Cipta Kemenkumham RI (No. 001700010)',
       'Katalog Hunian Multi-Filter & Integrasi Google Maps',
       '3-Role RBAC (Super Admin, Admin Tenan & Customer)',
       'Pantau Okupansi Kamar, Booking Anti-Bentrok & Kwitansi Cetak',
       'Chat Penyewa, Pengaduan Fasilitas & Notifikasi Email Otomatis',
     ],
-    toolBadges: ['NX', 'EX', 'SQL'],
+    toolBadges: ['HK', 'NX', 'SQL'],
     ticketBg: '#1D4ED8',
     ticketFg: '#F6F5F0',
     ticketTextLight: true,
     gridMode: 'left-7',
     heroImg: '/hackathon-base/simkos-landing.webp',
+    hakCipta: {
+      terdaftar: true,
+      nomorPencatatan: '001700010',
+      nomorPermohonan: 'EC002026272759',
+      tanggalPermohonan: '13 Desember 2026',
+      tanggalPengumuman: '13 Desember 2026',
+      jenisCiptaan: 'Program Komputer',
+      judulCiptaan: 'SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan',
+      masaPerlindungan: '50 Tahun sejak pertama kali diumumkan',
+      instansi: 'Kementerian Hukum Republik Indonesia (DJKI)',
+      pemegangHakCipta: 'Reza Fahmi Alkhamdani',
+      pencipta: [
+        'Reza Fahmi Alkhamdani',
+        'Dwi Handoko, S.Kom., M.T.I.',
+        'Tego Saputra',
+      ],
+      pdfUrl: '/certificates/hak-cipta-simkos.pdf',
+      lampiranImg: '/certificates/hak-cipta-simkos-lampiran.webp',
+      certImg: '/certificates/hak-cipta-simkos.webp',
+    },
     galleryImgs: [
       {
         src: '/hackathon-base/simkos-landing.webp',
@@ -485,6 +506,7 @@ export const SELECTED_WORKS = [
     solution:
       'Membangun SIMKOS dengan struktur frontend Next.js 14 (App Router) dan backend Node.js + Express REST API + MySQL (mysql2, JWT, bcrypt, multer, nodemailer) yang memisahkan peran Super Admin, Admin Tenan, dan Customer. Dilengkapi validasi anti-bentrok pemesanan, upload foto & bukti bayar tervalidasi, kwitansi cetak, pengaduan fasilitas otomatis ke email, serta dashboard statistik okupansi.',
     features: [
+      'Tercatat Hak Cipta Resmi Kemenkumham RI (HKI): Nomor Pencatatan 001700010 / Permohonan EC002026272759 kategori Program Komputer atas nama Pemegang Hak Cipta Reza Fahmi Alkhamdani (Tim Pencipta: Reza Fahmi Alkhamdani, Dwi Handoko, S.Kom., M.T.I., Tego Saputra).',
       '3 Peran Pengguna (RBAC): Super Admin (persetujuan/moderasi akun tenan), Admin Tenan (kelola properti, kamar, transaksi, pengaduan & chat), dan Customer (cari, pesan, chat & transaksi).',
       'Katalog Hunian & Multi-Filter Presisi: Pencarian kos/kontrakan berdasarkan kata kunci, jenis hunian, kota, batas harga, ketersediaan, lengkap dengan foto asli, fasilitas, koordinat Google Maps, dan tombol WhatsApp.',
       'Dashboard Statistik Admin Tenan: Pantau jumlah properti, kamar terisi vs kosong, tingkat okupansi hunian, pengaduan terbuka, dan grafik tren pendapatan 6 bulan.',
@@ -494,11 +516,13 @@ export const SELECTED_WORKS = [
       'Live deployment di simkos-web.vercel.app dan source code lengkap di GitHub (github.com/Rezafahmi17/kos-kontrakanku).',
     ],
     impact: [
+      'Meraih perlindungan hukum Hak Cipta (HKI) resmi selama 50 tahun dari Direktorat Jenderal Kekayaan Intelektual (DJKI) Kementerian Hukum RI.',
       'Mendigitalkan operasional pemilik kos dan kontrakan dari pencarian kamar, booking, verifikasi pembayaran, hingga penanganan keluhan fasilitas.',
       'Mencegah bentrok pemesanan kamar sekaligus memberikan transparansi tingkat okupansi dan pendapatan bulanan secara real-time.',
       'Menunjukkan penerapan arsitektur full-stack terpisah Next.js 14 + Express REST API + MySQL yang bersih, aman, dan siap dikembangkan ke produksi.',
     ],
     stack: [
+      'Hak Cipta No. 001700010',
       'Next.js 14',
       'React',
       'Node.js',
@@ -513,6 +537,7 @@ export const SELECTED_WORKS = [
     links: {
       live: 'https://simkos-web.vercel.app/',
       github: 'https://github.com/Rezafahmi17/kos-kontrakanku',
+      hakCiptaPdf: '/certificates/hak-cipta-simkos.pdf',
     },
   },
   {
@@ -1006,7 +1031,7 @@ export const EXPERIENCE_TIMELINE = [
   {
     period: 'DES 2026',
     role: 'Full-Stack Web Developer — SIMKOS (Manajemen Kos & Kontrakan)',
-    org: 'simkos-web.vercel.app · Next.js 14 · Express · MySQL',
+    org: 'simkos-web.vercel.app · Hak Cipta No. 001700010',
     detail:
       'Membangun sistem informasi manajemen kos & kontrakan dengan 3 role RBAC (Super Admin, Admin Tenan, Customer), pencarian multi-filter & Google Maps, pantau okupansi kamar, booking anti-bentrok, chat penyewa, pengaduan fasilitas ke email (Nodemailer), serta grafik tren pendapatan.',
   },
@@ -1186,7 +1211,7 @@ export const STACK_MATRIX = [
   },
 ];
 
-// Complete Playground / Archive Vault (28 Verified Projects, Certificates & Hak Cipta)
+// Complete Playground / Archive Vault (29 Verified Projects, Certificates & Hak Cipta)
 export const PLAYGROUND_ARCHIVE = [
   {
     slug: 'sim-ormawa-hmj',
@@ -1227,6 +1252,16 @@ export const PLAYGROUND_ARCHIVE = [
     img: '/certificates/hak-cipta-jekpol-polinela.webp',
     accent: '#15803D',
     code: 'HK-02',
+  },
+  {
+    slug: 'hak-cipta-simkos',
+    title: 'Surat Pencatatan Hak Cipta SIMKOS (Kemenkumham RI)',
+    category: 'HAK CIPTA RESMI',
+    issuer: 'DJKI Kemenkumham RI · No. 001700010',
+    year: '2026',
+    img: '/certificates/hak-cipta-simkos.webp',
+    accent: '#1D4ED8',
+    code: 'HK-03',
   },
   {
     slug: 'kasirin',

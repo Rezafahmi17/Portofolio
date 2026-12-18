@@ -223,6 +223,14 @@ export const PROJECT_META = [
     color: "bg-blue-700",
     img: "/hackathon-base/simkos-landing.webp",
   },
+  {
+    id: 28,
+    slug: "hak-cipta-simkos",
+    title: "Surat Hak Cipta SIMKOS (Kemenkumham RI)",
+    category: "Hak Cipta Resmi DJKI",
+    color: "bg-blue-800",
+    img: "/certificates/hak-cipta-simkos.webp",
+  },
 ];
 
 export const PROJECT_META_BY_SLUG = PROJECT_META.reduce((accumulator, item) => {

@@ -154,6 +154,13 @@ export const PORTFOLIO_DATA = {
         "Aplikasi mobile pemesanan ojek online khusus mahasiswa Polinela berbasis Flutter (Dart), PHP REST API, MySQL Atomic Locks, dan Google Maps API (Localhost · Hak Cipta Kemenkumham No. 001671659).",
     },
     {
+      slug: "hak-cipta-simkos",
+      title: "Surat Pencatatan Hak Cipta SIMKOS (Kemenkumham RI)",
+      category: "Hak Cipta Resmi DJKI",
+      description:
+        "Surat Pencatatan Hak Cipta resmi dari Kementerian Hukum RI (DJKI No. 001700010 / EC002026272759) kategori Program Komputer dengan Reza Fahmi Alkhamdani sebagai Pencipta & Pemegang Hak Cipta.",
+    },
+    {
       slug: "hak-cipta-jekpol",
       title: "Surat Pencatatan Hak Cipta JEKPOL Polinela (Kemenkumham RI)",
       category: "Hak Cipta Resmi DJKI",
