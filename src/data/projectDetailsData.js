@@ -1014,7 +1014,7 @@ export const PROJECT_DETAILS_DATA = {
     category: "Property & Boarding House Management System",
     heroImg: "/hackathon-base/simkos-landing.webp",
     tagline:
-      "Aplikasi web full-stack Manajemen Kosan & Kontrakan berbasis Next.js 14 (App Router), Node.js Express REST API, dan MySQL dengan 3 role RBAC, pantau okupansi kamar, booking anti-bentrok, chat penyewa, dan notifikasi email otomatis (Localhost Dev).",
+      "Aplikasi web full-stack Manajemen Kosan & Kontrakan berbasis Next.js 14 (App Router), Node.js Express REST API, dan MySQL dengan 3 role RBAC, pantau okupansi kamar, booking anti-bentrok, chat penyewa, dan notifikasi email otomatis (Live di simkos-web.vercel.app).",
     year: "2026",
     kicker: "Full-Stack Property Platform · Next.js 14 + Express + MySQL",
     featuresTitle: "Fitur Utama & Arsitektur SIMKOS",
@@ -1044,7 +1044,7 @@ export const PROJECT_DETAILS_DATA = {
       "Multer",
       "Nodemailer",
       "Google Maps",
-      "Localhost / XAMPP",
+      "Vercel",
     ],
     features: [
       "3 Role RBAC Lengkap: Super Admin (verifikasi & moderasi akun tenan), Admin Tenan (kelola properti, kamar, transaksi, pengaduan & chat), dan Customer (eksplorasi katalog, pesan kamar & transaksi).",
@@ -1059,6 +1059,7 @@ export const PROJECT_DETAILS_DATA = {
       "Tersedia lengkap di GitHub (github.com/Rezafahmi17/kos-kontrakanku) dengan skrip setup database otomatis.",
     ],
     links: {
+      live: "https://simkos-web.vercel.app/",
       github: "https://github.com/Rezafahmi17/kos-kontrakanku",
     },
   },

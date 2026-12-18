@@ -449,7 +449,7 @@ export const SELECTED_WORKS = [
     category: 'Property & Rental Management',
     creativeField: 'Full-Stack Multi-Role Property Management & Booking',
     year: '2026',
-    duration: 'Des 2026 · Localhost Dev',
+    duration: 'Des 2026 · Production Live',
     client: 'Pengelola Kos, Kontrakan & Penyewa (Multi-Tenan)',
     role: 'Full-Stack Web Developer',
     deliverables: [
@@ -491,7 +491,7 @@ export const SELECTED_WORKS = [
       'Booking Anti-Bentrok & Verifikasi Pembayaran: Validasi bentrok pemesanan kamar, upload bukti transfer via Multer, verifikasi pembayaran, serta kwitansi siap cetak.',
       'Komunikasi & Pengaduan Terintegrasi: Fitur Chat Penyewa in-app, koordinasi cepat WhatsApp, pelaporan pengaduan fasilitas (baru/diproses/selesai) dengan notifikasi email otomatis melalui Nodemailer.',
       'Ulasan, Rating & Keamanan: Sistem ulasan penyewa, notifikasi in-app, autentikasi JWT + hashing bcrypt, serta validasi ukuran & tipe unggahan berkas.',
-      'Source code lengkap tersedia di GitHub (github.com/Rezafahmi17/kos-kontrakanku) — berjalan pada environment lokal (localhost / XAMPP).',
+      'Live deployment di simkos-web.vercel.app dan source code lengkap di GitHub (github.com/Rezafahmi17/kos-kontrakanku).',
     ],
     impact: [
       'Mendigitalkan operasional pemilik kos dan kontrakan dari pencarian kamar, booking, verifikasi pembayaran, hingga penanganan keluhan fasilitas.',
@@ -508,9 +508,10 @@ export const SELECTED_WORKS = [
       'Multer',
       'Nodemailer',
       'Google Maps',
-      'Localhost / XAMPP',
+      'Vercel',
     ],
     links: {
+      live: 'https://simkos-web.vercel.app/',
       github: 'https://github.com/Rezafahmi17/kos-kontrakanku',
     },
   },
@@ -1005,7 +1006,7 @@ export const EXPERIENCE_TIMELINE = [
   {
     period: 'DES 2026',
     role: 'Full-Stack Web Developer — SIMKOS (Manajemen Kos & Kontrakan)',
-    org: 'Next.js 14 · Express REST API · MySQL (Localhost)',
+    org: 'simkos-web.vercel.app · Next.js 14 · Express · MySQL',
     detail:
       'Membangun sistem informasi manajemen kos & kontrakan dengan 3 role RBAC (Super Admin, Admin Tenan, Customer), pencarian multi-filter & Google Maps, pantau okupansi kamar, booking anti-bentrok, chat penyewa, pengaduan fasilitas ke email (Nodemailer), serta grafik tren pendapatan.',
   },
@@ -1281,7 +1282,7 @@ export const PLAYGROUND_ARCHIVE = [
     slug: 'simkos',
     title: 'SIMKOS — Sistem Informasi Manajemen Kosan & Kontrakan',
     category: 'WEB APPS',
-    issuer: 'Next.js 14 · Express · MySQL (Localhost)',
+    issuer: 'Next.js 14 · Express · MySQL (Live)',
     year: '2026',
     img: '/hackathon-base/simkos-landing.webp',
     accent: '#1D4ED8',
