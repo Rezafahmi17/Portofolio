@@ -240,6 +240,20 @@ export const PORTFOLIO_DATA = {
   ],
   achievements: [
     {
+      title: "Mahasiswa Berprestasi — Prodi D3 Manajemen Informatika Polinela (2026)",
+      project: "Politeknik Negeri Lampung · MIP 2026",
+      description: "Sertifikat Penghargaan resmi (No. 066/DST/PL15.12.1/PN.05/2026) sebagai Mahasiswa Berprestasi Program Studi D3 Manajemen Informatika Politeknik Negeri Lampung.",
+      techStack: ["Mahasiswa Berprestasi", "D3 Manajemen Informatika", "Polinela"],
+      links: {},
+    },
+    {
+      title: "Participant International Innovation 4Force 2026 — Scientific Paper (KTI)",
+      project: "International Competition · 5 Negara ASEAN",
+      description: "Peserta kompetisi internasional International Innovation 4Force 2026 kategori Scientific Paper (KTI) bersama peserta dari Indonesia, Malaysia, Thailand, Kamboja, dan Vietnam (No. 5280/DST/PL15/KM.01.14/2026).",
+      techStack: ["Scientific Paper (KTI)", "International Competition", "Smart Solutions"],
+      links: {},
+    },
+    {
       title: "Surat Pencatatan Hak Cipta SIM ORMAWA — Kemenkumham RI (2026)",
       project: "DJKI Kementerian Hukum Republik Indonesia",
       description: "Terdaftar resmi Hak Cipta Program Komputer No. 001584450 / EC002026218676 dengan masa perlindungan 50 tahun atas nama Reza Fahmi Alkhamdani, Kurniawan Saputra, dan Tego Saputra.",

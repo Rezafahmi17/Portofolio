@@ -231,6 +231,22 @@ export const PROJECT_META = [
     color: "bg-blue-800",
     img: "/certificates/hak-cipta-simkos.webp",
   },
+  {
+    id: 29,
+    slug: "mahasiswa-berprestasi-polinela",
+    title: "Mahasiswa Berprestasi — D3 MI Polinela",
+    category: "Academic Award",
+    color: "bg-amber-500",
+    img: "/certificates/mahasiswa-berprestasi-mi-polinela-2026.webp",
+  },
+  {
+    id: 30,
+    slug: "innovation-4force-2026",
+    title: "International Innovation 4Force 2026 (KTI)",
+    category: "International Competition",
+    color: "bg-orange-600",
+    img: "/certificates/innovation-4force-2026-international.webp",
+  },
 ];
 
 export const PROJECT_META_BY_SLUG = PROJECT_META.reduce((accumulator, item) => {

@@ -66,7 +66,7 @@ export const HERO_STICKERS = [
   {
     id: 'sticker-verified',
     type: 'pill-stamp',
-    label: '29+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
+    label: '31+ VERIFIED WORKS, CERTS & HAK CIPTA ★ KEMENKUMHAM · PNJ · IBM · AWS',
     bg: '#F6F5F0',
     fg: '#121212',
     accent: '#FF3B00',
@@ -1127,6 +1127,18 @@ export const EDUCATION_HISTORY = [
 export const PRESTASI_LIST = [
   {
     year: '2026',
+    badge: 'MAWAPRES',
+    title: 'Mahasiswa Berprestasi — Prodi D3 Manajemen Informatika',
+    location: 'Politeknik Negeri Lampung (No. 066/DST/PL15.12.1/PN.05/2026)',
+  },
+  {
+    year: '2026',
+    badge: 'INTERNATIONAL',
+    title: 'Participant Scientific Paper (KTI) — International Innovation 4Force 2026',
+    location: 'Polinela · 5 Negara ASEAN (ID, MY, TH, KH, VN)',
+  },
+  {
+    year: '2026',
     badge: 'JUARA 1',
     title: 'Juara 1 Futsal Umum UKM Katolik',
     location: 'Bandar Lampung, Lampung',
@@ -1211,7 +1223,7 @@ export const STACK_MATRIX = [
   },
 ];
 
-// Complete Playground / Archive Vault (29 Verified Projects, Certificates & Hak Cipta)
+// Complete Playground / Archive Vault (31 Verified Projects, Certificates & Hak Cipta)
 export const PLAYGROUND_ARCHIVE = [
   {
     slug: 'sim-ormawa-hmj',
@@ -1262,6 +1274,26 @@ export const PLAYGROUND_ARCHIVE = [
     img: '/certificates/hak-cipta-simkos.webp',
     accent: '#1D4ED8',
     code: 'HK-03',
+  },
+  {
+    slug: 'mahasiswa-berprestasi-polinela',
+    title: 'Mahasiswa Berprestasi — D3 Manajemen Informatika Polinela',
+    category: 'ACHIEVEMENTS',
+    issuer: 'Politeknik Negeri Lampung · MIP 2026',
+    year: '2026',
+    img: '/certificates/mahasiswa-berprestasi-mi-polinela-2026.webp',
+    accent: '#F59E0B',
+    code: 'AWD-01',
+  },
+  {
+    slug: 'innovation-4force-2026',
+    title: 'International Innovation 4Force 2026 — Scientific Paper (KTI)',
+    category: 'COMPETITIONS & CERTS',
+    issuer: 'Polinela · 5 Negara ASEAN',
+    year: '2026',
+    img: '/certificates/innovation-4force-2026-international.webp',
+    accent: '#EA580C',
+    code: 'INT-01',
   },
   {
     slug: 'kasirin',

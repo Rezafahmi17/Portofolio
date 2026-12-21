@@ -378,7 +378,7 @@ export default function BehindTheCurtainsSection() {
                     <span>Prestasi</span>
                   </h3>
                   <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6E6D68]">
-                    4 TROPHIES
+                    {PRESTASI_LIST.length} AWARDS
                   </span>
                 </div>
 
@@ -388,7 +388,7 @@ export default function BehindTheCurtainsSection() {
                       <div className="flex items-center justify-between gap-2 font-mono text-[10px] uppercase">
                         <span
                           className={`px-2 py-0.5 rounded font-bold ${
-                            ach.badge === 'JUARA 1'
+                            ach.badge === 'JUARA 1' || ach.badge === 'MAWAPRES' || ach.badge === 'INTERNATIONAL'
                               ? 'bg-[#F4BE2A] text-[#121212]'
                               : 'bg-[#121212] text-[#F6F5F0]'
                           }`}

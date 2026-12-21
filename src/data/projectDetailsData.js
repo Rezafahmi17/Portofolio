@@ -1153,4 +1153,79 @@ export const PROJECT_DETAILS_DATA = {
       hakCiptaPdf: "/certificates/hak-cipta-simkos.pdf",
     },
   },
+  "mahasiswa-berprestasi-polinela": {
+    title: "Mahasiswa Berprestasi — Program Studi D3 Manajemen Informatika Politeknik Negeri Lampung",
+    category: "Academic Award & Recognition · Polinela",
+    heroImg: "/certificates/mahasiswa-berprestasi-mi-polinela-2026.webp",
+    tagline:
+      "Sertifikat Penghargaan sebagai Mahasiswa Berprestasi Program Studi D3 Manajemen Informatika Politeknik Negeri Lampung atas dedikasi, pencapaian, dan prestasi yang diraih sepanjang tahun 2026.",
+    year: "2026",
+    kicker: "Politeknik Negeri Lampung · D3 Manajemen Informatika (MIP 2026)",
+    featuresTitle: "Detail Sertifikat Penghargaan",
+    impactTitle: "Makna Capaian & Pengakuan Akademik",
+    stackTitle: "Bidang & Instansi",
+    galleryImgs: [
+      {
+        src: "/certificates/mahasiswa-berprestasi-mi-polinela-2026.webp",
+        caption: "Sertifikat Penghargaan Mahasiswa Berprestasi Prodi D3 Manajemen Informatika Politeknik Negeri Lampung (No. 066/DST/PL15.12.1/PN.05/2026).",
+      },
+    ],
+    stack: [
+      "Mahasiswa Berprestasi",
+      "D3 Manajemen Informatika",
+      "Politeknik Negeri Lampung",
+      "Polinela IT Center",
+      "No. 066/DST/PL15.12.1/PN.05/2026",
+    ],
+    features: [
+      "Nomor Sertifikat Resmi: NO.066/DST/PL15.12.1/PN.05/2026.",
+      "Penerima: Reza Fahmi Alkhamdani — Predikat: Mahasiswa Berprestasi.",
+      "Program Studi: Diploma III (D3) Manajemen Informatika, Politeknik Negeri Lampung.",
+      "Disahkan oleh Akhmad Jayadi, S.Kom., M.Cs. (Koordinator Program Studi Manajemen Informatika Polinela) dan Raffi Ramadhan Oktaviasyah (Ketua Himpunan Mahasiswa Polinela IT Center Tahun 2026/2027).",
+    ],
+    impact: [
+      "Pengakuan resmi tingkat program studi atas kontribusi aktif dalam rekayasa perangkat lunak, karya inovasi terdaftar Hak Cipta (HKI), kompetisi, dan kepemimpinan organisasi mahasiswa.",
+      "Memperkuat kredibilitas akademik serta rekam jejak prestasi di Politeknik Negeri Lampung.",
+    ],
+    links: {},
+  },
+  "innovation-4force-2026": {
+    title: "International Innovation 4Force 2026 — Scientific Paper (KTI) Category",
+    category: "International Competition · 5 ASEAN Countries",
+    heroImg: "/certificates/innovation-4force-2026-international.webp",
+    tagline:
+      "Sertifikat kepesertaan kompetisi internasional International Innovation 4Force 2026 kategori Scientific Paper (Karya Tulis Ilmiah / KTI) bertema 'Tech and Creativity in Action: Engineering Smart Solutions for the Future' yang diikuti peserta dari 5 negara ASEAN.",
+    year: "2026",
+    kicker: "International Competition · Indonesia, Malaysia, Thailand, Cambodia & Vietnam",
+    featuresTitle: "Detail Kompetisi & Sertifikat",
+    impactTitle: "Capaian & Eksposur Internasional",
+    stackTitle: "Tema & Cakupan Kompetisi",
+    galleryImgs: [
+      {
+        src: "/certificates/innovation-4force-2026-international.webp",
+        caption: "Certificate of Participation International Innovation 4Force 2026 — Scientific Paper (KTI) Category (No. 5280/DST/PL15/KM.01.14/2026).",
+      },
+    ],
+    stack: [
+      "International Competition",
+      "Scientific Paper (KTI)",
+      "Smart Solutions",
+      "5 ASEAN Countries",
+      "Politeknik Negeri Lampung",
+      "No. 5280/DST/PL15/KM.01.14/2026",
+    ],
+    features: [
+      "Nomor Sertifikat: 5280/DST/PL15/KM.01.14/2026.",
+      "Peran & Kategori: Participant — Scientific Paper (KTI) Category.",
+      "Tema Kompetisi: 'Tech and Creativity in Action: Engineering Smart Solutions for the Future'.",
+      "Cakupan Internasional: Melibatkan peserta dari Indonesia, Malaysia, Thailand, Kamboja (Cambodia), dan Vietnam.",
+      "Pelaksanaan: Politeknik Negeri Lampung, Bandar Lampung, 14–15 Oktober 2026.",
+      "Disahkan oleh Dr. Dwi Puji Hartono, S.Pi., M.Si. (Direktur Politeknik Negeri Lampung).",
+    ],
+    impact: [
+      "Mengasah kemampuan riset terapan, penulisan karya tulis ilmiah (KTI), dan perancangan solusi teknologi cerdas di tingkat internasional.",
+      "Memperluas pengalaman berkompetisi lintas negara ASEAN di bidang rekayasa teknologi dan inovasi kreatif.",
+    ],
+    links: {},
+  },
 };
