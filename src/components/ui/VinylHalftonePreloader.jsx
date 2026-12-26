@@ -313,15 +313,6 @@ const VHP_CSS = `
 .vhp-item:focus-visible { outline: 2px solid var(--vhp-glow); outline-offset: .12em; }
 .vhp-item .vhp-play { display: inline-block; font-size: .5em; margin-left: .3em; vertical-align: .55em; transition: transform 300ms ease; }
 .vhp-item:enabled:hover .vhp-play { transform: translateX(.25em); }
-.vhp-skip {
-  position: absolute; right: clamp(16px, 2.6vmin, 34px); top: clamp(14px, 2.4vmin, 28px); z-index: 12;
-  border: 1.5px solid var(--vhp-ink); background: var(--vhp-glow); color: var(--vhp-ink);
-  font-family: var(--font-mono, monospace); font-size: 10.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase;
-  padding: 7px 14px; border-radius: 999px; cursor: pointer;
-  transition: transform 220ms ease, background-color 220ms ease, color 220ms ease, opacity 350ms ease;
-  animation: vhp-fade 700ms 500ms both;
-}
-.vhp-skip:hover { background: var(--vhp-ink); color: var(--vhp-glow); transform: translateY(-1px); }
 .vhp-hint {
   position: absolute; right: clamp(16px, 2.6vmin, 34px); bottom: clamp(14px, 2.4vmin, 30px); margin: 0;
   font-family: var(--font-mono, monospace); font-size: 10.5px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase;
@@ -333,8 +324,7 @@ const VHP_CSS = `
 .vhp-gate[data-phase="exit"] .vhp-label { opacity: 0; transform: translate(-6%, -50%) scale(.96); }
 .vhp-gate[data-phase="exit"] .vhp-label[data-align="center"] { transform: translate(-50%, -54%) scale(.96); }
 .vhp-gate[data-phase="exit"] .vhp-ring,
-.vhp-gate[data-phase="exit"] .vhp-hint,
-.vhp-gate[data-phase="exit"] .vhp-skip { opacity: 0; transition: opacity 320ms ease; }
+.vhp-gate[data-phase="exit"] .vhp-hint { opacity: 0; transition: opacity 320ms ease; }
 .vhp-gate[data-phase="exit"] .vhp-stage { animation: vhp-leave 560ms cubic-bezier(.7,0,.84,0) both; animation-delay: calc(var(--i) * 55ms); }
 .vhp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @keyframes vhp-fade { from { opacity: 0; } }
@@ -344,7 +334,7 @@ const VHP_CSS = `
 @keyframes vhp-pop { from { opacity: 0; transform: scale(.7) rotate(-4deg); } }
 @keyframes vhp-blink { to { opacity: .18; } }
 @media (prefers-reduced-motion: reduce) {
-  .vhp-label > *, .vhp-stage, .vhp-ring, .vhp-hint, .vhp-skip, .vhp-big > b[data-ready="true"] { animation: none !important; }
+  .vhp-label > *, .vhp-stage, .vhp-ring, .vhp-hint, .vhp-big > b[data-ready="true"] { animation: none !important; }
   .vhp-item, .vhp-label { transition: none; }
   .vhp-item[data-state="on"] { transform: skewX(-7deg) rotate(-3deg) scale(1.04); }
   .vhp-item::before, .vhp-item::after { display: none; }
@@ -375,8 +365,8 @@ export default function VinylHalftonePreloader({
   subtitle = 'full-stack & mobile',
   loadingWord = 'Loading',
   readyWord = 'Backstage',
-  credits = ['D3 Manajemen Informatika', "Polinela · Portfolio '26"],
-  ringText = 'SIDE A  ·  REZA FAHMI ALKHAMDANI  ·  BACKSTAGE PASS  ·  31+ WORKS & 3 HKI  ·  2026  ·  ',
+  credits = ['D3 Manajemen Informatika', 'Polinela · Portofolio'],
+  ringText = 'SIDE A  ·  REZA FAHMI ALKHAMDANI  ·  PORTOFOLIO  ·  FULL-STACK & MOBILE  ·  ',
   stages = ['Tuning', 'Building', 'Pressing', 'Enter'],
   bpm = 122,
   hint = 'Drag the vinyl to scratch',
@@ -763,10 +753,6 @@ export default function VinylHalftonePreloader({
     if (live.current.phase === 'ready') live.current.wantExit = true;
   };
 
-  const skipIntro = () => {
-    live.current.skipNow = true;
-  };
-
   if (phase === 'done' && !loop) return null;
 
   const lay = vhpLayout(size.w || 1280, size.h || 720, list.length);
@@ -838,17 +824,6 @@ export default function VinylHalftonePreloader({
             />
           )}
 
-          {!loop && (
-            <button
-              type="button"
-              onClick={skipIntro}
-              className="vhp-skip"
-              aria-label="Skip intro preloader"
-            >
-              SKIP INTRO ↗
-            </button>
-          )}
-
           <svg
             className="vhp-ring"
             aria-hidden="true"
@@ -880,7 +855,7 @@ export default function VinylHalftonePreloader({
                 opacity={0.35}
               />
               <text fontSize={ringFont} opacity={0.68}>
-                <textPath href={`#${ringId}`}>{ringText + ringText + ringText}</textPath>
+                <textPath href={`#${ringId}`}>{ringText + ringText}</textPath>
               </text>
             </g>
           </svg>
