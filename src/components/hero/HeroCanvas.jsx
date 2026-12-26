@@ -7,6 +7,7 @@ import {
 import DraggableArtifact from './DraggableArtifact';
 import InteractiveLanyardPass from './InteractiveLanyardPass';
 import { scrollToTarget } from '../shared/SmoothScrollProvider';
+import MaskTextReveal from '../ui/MaskTextReveal';
 
 const PILL_NAV = [
   { label: 'About me', target: 'about-section' },
@@ -45,7 +46,7 @@ function StarburstSticker() {
   );
 }
 
-export default function HeroCanvas({ onOpenQuickProject }) {
+export default function HeroCanvas({ onOpenQuickProject, heroReady = true }) {
   const stageCardRef = useRef(null);
   const [stageMode, setStageMode] = useState('pink'); // 'pink' (Screenshot 1) | 'paper' (PRD Warm Paper)
   const [shuffleSeed, setShuffleSeed] = useState(0);
@@ -181,7 +182,14 @@ export default function HeroCanvas({ onOpenQuickProject }) {
         <div className="relative z-30 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center px-5 sm:px-10 md:px-14 pt-4 pb-6">
           {/* Left Column: Bold Editorial Statement & Instant Status */}
           <div className="lg:col-span-6 space-y-5 relative z-20">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#121212]/25 bg-white/25 backdrop-blur-sm font-mono text-[10.5px] uppercase tracking-[0.1em] font-semibold">
+            <div
+              className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#121212]/25 bg-white/25 backdrop-blur-sm font-mono text-[10.5px] uppercase tracking-[0.1em] font-semibold transition-all duration-700"
+              style={{
+                opacity: heroReady ? 1 : 0,
+                transform: heroReady ? 'translate3d(0,0,0)' : 'translate3d(0,14px,0)',
+                transitionDelay: '60ms',
+              }}
+            >
               <span>INTERACTIVE EDITORIAL PORTFOLIO // 2026</span>
             </div>
 
@@ -189,22 +197,48 @@ export default function HeroCanvas({ onOpenQuickProject }) {
               className="font-condensed uppercase text-[#121212] tracking-[-0.02em] leading-[0.91]"
               style={{ fontSize: 'clamp(3.1rem, 6.4vw, 5.8rem)' }}
             >
-              {EDITORIAL_PROFILE.heroHeadlineTop}
+              <MaskTextReveal
+                mode="words"
+                text={EDITORIAL_PROFILE.heroHeadlineTop}
+                trigger={heroReady}
+                delay={110}
+                stagger={65}
+              />
               <br />
               <span className="inline-flex flex-wrap items-baseline gap-x-3">
-                <span>{EDITORIAL_PROFILE.heroHeadlineBottom}</span>
-                <span className="font-serif italic font-normal lowercase text-[0.78em] tracking-normal underline decoration-[#121212]/40 decoration-2 underline-offset-4">
+                <MaskTextReveal
+                  mode="words"
+                  text={EDITORIAL_PROFILE.heroHeadlineBottom}
+                  trigger={heroReady}
+                  delay={250}
+                  stagger={65}
+                />
+                <MaskTextReveal
+                  mode="line"
+                  trigger={heroReady}
+                  delay={410}
+                  className="font-serif italic font-normal lowercase text-[0.78em] tracking-normal underline decoration-[#121212]/40 decoration-2 underline-offset-4"
+                >
                   for web apps
-                </span>
+                </MaskTextReveal>
               </span>
             </h1>
 
             <p className="font-sans text-[15.5px] sm:text-[17px] leading-[1.58] text-[#121212]/90 max-w-[46ch] font-medium">
-              {EDITORIAL_PROFILE.heroSubheadline}
+              <MaskTextReveal mode="line" trigger={heroReady} delay={480} skew={1}>
+                {EDITORIAL_PROFILE.heroSubheadline}
+              </MaskTextReveal>
             </p>
 
             {/* Primary Instant CTAs */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
+            <div
+              className="flex flex-wrap items-center gap-3 pt-1 transition-all duration-700"
+              style={{
+                opacity: heroReady ? 1 : 0,
+                transform: heroReady ? 'translate3d(0,0,0)' : 'translate3d(0,18px,0)',
+                transitionDelay: '580ms',
+              }}
+            >
               <button
                 type="button"
                 onClick={() => scrollToTarget('project-section')}
@@ -311,7 +345,14 @@ export default function HeroCanvas({ onOpenQuickProject }) {
             className="w-full text-center font-condensed uppercase text-[#111111] tracking-[-0.025em] leading-[0.79] whitespace-nowrap"
             style={{ fontSize: 'clamp(4.1rem, 17.6vw, 19rem)' }}
           >
-            {EDITORIAL_PROFILE.displayBannerName}
+            <MaskTextReveal
+              mode="chars"
+              text={EDITORIAL_PROFILE.displayBannerName}
+              trigger={heroReady}
+              delay={320}
+              stagger={38}
+              duration={880}
+            />
           </div>
         </div>
       </div>

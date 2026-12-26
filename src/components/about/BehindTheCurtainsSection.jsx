@@ -22,6 +22,7 @@ import {
 } from '../../data/editorialPortfolioData';
 import DraggableArtifact from '../hero/DraggableArtifact';
 import RevealOnScroll from '../shared/RevealOnScroll';
+import MaskTextReveal from '../ui/MaskTextReveal';
 
 function InstrumentStickerShape({ item }) {
   const renderIcon = () => {
@@ -81,7 +82,11 @@ export default function BehindTheCurtainsSection() {
               className="font-condensed uppercase text-[#F4EFE6] leading-[0.94] tracking-[-0.015em] mb-8 sm:mb-10"
               style={{ fontSize: 'clamp(2.5rem, 6.2vw, 5.5rem)' }}
             >
-              BEHIND THE CURTAINS: MEET REZA FAHMI
+              <MaskTextReveal
+                mode="words"
+                text="BEHIND THE CURTAINS: MEET REZA FAHMI"
+                stagger={50}
+              />
             </h2>
           </RevealOnScroll>
 
@@ -260,7 +265,9 @@ export default function BehindTheCurtainsSection() {
             <div id="experience-section" className="space-y-5">
               <div className="flex items-baseline justify-between border-b border-[#121212] pb-3">
                 <h3 className="font-serif text-3xl sm:text-4xl text-[#121212]">
-                  Pengalaman Proyek &amp; <span className="italic">Kepemimpinan</span>
+                  <MaskTextReveal mode="line">
+                    Pengalaman Proyek &amp; <span className="italic">Kepemimpinan</span>
+                  </MaskTextReveal>
                 </h3>
                 <span className="font-mono text-xs uppercase tracking-[0.08em] text-[#6E6D68]">
                   2018 — 2027
@@ -298,7 +305,9 @@ export default function BehindTheCurtainsSection() {
             <div id="tech-stack-section" className="space-y-5">
               <div className="flex items-baseline justify-between border-b border-[#121212] pb-3">
                 <h3 className="font-serif text-3xl sm:text-4xl text-[#121212]">
-                  Keahlian &amp; <span className="italic">Tech Stack</span>
+                  <MaskTextReveal mode="line">
+                    Keahlian &amp; <span className="italic">Tech Stack</span>
+                  </MaskTextReveal>
                 </h3>
                 <span className="font-mono text-xs uppercase tracking-[0.08em] text-[#6E6D68]">
                   FULL CV TOOLKIT

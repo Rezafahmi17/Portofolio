@@ -3,6 +3,7 @@ import { ArrowUpRight, LayoutGrid, List, Ticket, ExternalLink, Sparkles, Github 
 import { SELECTED_WORKS, PLAYGROUND_ARCHIVE } from '../../data/editorialPortfolioData';
 import PerforatedTicketCard from '../shared/PerforatedTicketCard';
 import RevealOnScroll from '../shared/RevealOnScroll';
+import MaskTextReveal from '../ui/MaskTextReveal';
 import { scrollToTarget } from '../shared/SmoothScrollProvider';
 
 // Vintage Pointing Hand SVG (Exact Homage to Screenshot 4 Bottom CTA)
@@ -122,11 +123,17 @@ export default function EditorialShowcase({ onSelectWork }) {
               className="font-condensed uppercase text-[#F4EFE6] leading-[0.94] tracking-[-0.015em]"
               style={{ fontSize: 'clamp(2.8rem, 6vw, 5.4rem)' }}
             >
-              COME ON IN!
+              <MaskTextReveal mode="line" delay={0}>
+                COME ON IN!
+              </MaskTextReveal>
               <br />
-              EXPLORE MY
+              <MaskTextReveal mode="line" delay={110}>
+                EXPLORE MY
+              </MaskTextReveal>
               <br />
-              CREATIVE SHOWCASE
+              <MaskTextReveal mode="line" delay={220}>
+                CREATIVE SHOWCASE
+              </MaskTextReveal>
             </h2>
 
             <p className="font-sans text-base sm:text-[17px] text-[#F4EFE6]/75 max-w-[50ch] leading-relaxed">

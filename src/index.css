@@ -178,6 +178,55 @@ html.lenis body {
   animation: view-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+/* Editorial Masking Text Curtain Wipe */
+@keyframes mask-curtain-sweep {
+  0% {
+    transform-origin: left center;
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  45% {
+    transform-origin: left center;
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  55% {
+    transform-origin: right center;
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform-origin: right center;
+    transform: scaleX(0);
+    opacity: 0;
+  }
+}
+
+/* Tactile Micro-interactions for Editorial Cards & Buttons */
+.card-editorial-lift {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease;
+}
+.card-editorial-lift:hover {
+  transform: translate3d(0, -5px, 0);
+  box-shadow: 0 22px 42px rgba(18, 18, 18, 0.14);
+}
+
+/* Subtle Ambient Float for Badges */
+@keyframes editorial-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+.animate-editorial-float {
+  animation: editorial-float 4.8s ease-in-out infinite;
+}
+
 /* Respect Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *,

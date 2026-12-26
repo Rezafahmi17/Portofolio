@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { EDITORIAL_PROFILE } from '../../data/editorialPortfolioData';
 import RevealOnScroll from '../shared/RevealOnScroll';
+import MaskTextReveal from '../ui/MaskTextReveal';
 import { scrollToTarget } from '../shared/SmoothScrollProvider';
 
 export default function HighImpactFooter({ onCopyEmail, emailCopied }) {
@@ -35,12 +36,20 @@ export default function HighImpactFooter({ onCopyEmail, emailCopied }) {
             className="font-condensed uppercase text-[#F4EFE6] leading-[0.88] tracking-[-0.02em]"
             style={{ fontSize: 'clamp(3.3rem, 10.5vw, 9.8rem)' }}
           >
-            LET&apos;S CREATE
+            <MaskTextReveal mode="line" delay={0}>
+              LET&apos;S CREATE
+            </MaskTextReveal>
             <br />
-            <span className="text-[#FF3B00]">SOMETHING</span>{' '}
-            <span className="font-serif italic font-normal lowercase text-[#F4EFE6]">
+            <MaskTextReveal mode="line" delay={140} className="text-[#FF3B00]">
+              SOMETHING
+            </MaskTextReveal>{' '}
+            <MaskTextReveal
+              mode="line"
+              delay={260}
+              className="font-serif italic font-normal lowercase text-[#F4EFE6]"
+            >
               iconic.
-            </span>
+            </MaskTextReveal>
           </h2>
         </RevealOnScroll>
 

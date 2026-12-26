@@ -4,10 +4,14 @@ import {
   PLAYGROUND_ARCHIVE,
   SERVICES_SETLIST,
 } from '../../data/editorialPortfolioData';
+import MaskTextReveal from '../ui/MaskTextReveal';
+import RevealOnScroll from '../shared/RevealOnScroll';
 
 const ARCHIVE_FILTERS = [
   'ALL',
   'WEB APPS',
+  'MOBILE APPS',
+  'HAK CIPTA RESMI',
   'AI & AGENTS',
   'IBM GRANITE & DATA',
   'BACKEND & CLOUD',
@@ -39,7 +43,11 @@ export default function PlaygroundVault({ onOpenBySlug }) {
                 className="font-condensed uppercase text-[#121212] leading-[0.94] tracking-[-0.015em]"
                 style={{ fontSize: 'clamp(2.5rem, 5.2vw, 4.6rem)' }}
               >
-                THE FULL SETLIST: WHAT I BUILD &amp; DELIVER
+                <MaskTextReveal
+                  mode="words"
+                  text="THE FULL SETLIST: WHAT I BUILD & DELIVER"
+                  stagger={42}
+                />
               </h2>
             </div>
             <p className="font-serif italic text-xl sm:text-2xl text-[#6E6D68] max-w-md">
@@ -48,11 +56,11 @@ export default function PlaygroundVault({ onOpenBySlug }) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-            {SERVICES_SETLIST.map((srv) => (
-              <div
-                key={srv.number}
-                className="group p-6 rounded-2xl bg-[#EBE9E1] border border-[#121212]/15 flex flex-col justify-between hover:bg-[#121212] hover:text-[#F6F5F0] transition-all duration-300"
-              >
+            {SERVICES_SETLIST.map((srv, sIdx) => (
+              <RevealOnScroll key={srv.number} delay={sIdx * 80} className="h-full">
+                <div
+                  className="group h-full p-6 rounded-2xl bg-[#EBE9E1] border border-[#121212]/15 flex flex-col justify-between hover:bg-[#121212] hover:text-[#F6F5F0] card-editorial-lift"
+                >
                 <div>
                   <div className="flex items-center justify-between font-mono text-xs mb-5">
                     <span className="px-2.5 py-1 rounded-full bg-[#121212] text-[#F6F5F0] group-hover:bg-[#FF3B00] transition-colors">
@@ -78,7 +86,8 @@ export default function PlaygroundVault({ onOpenBySlug }) {
                     </span>
                   ))}
                 </div>
-              </div>
+                </div>
+              </RevealOnScroll>
             ))}
           </div>
         </div>
@@ -94,8 +103,12 @@ export default function PlaygroundVault({ onOpenBySlug }) {
                 className="font-serif text-[#121212] leading-[1.02] tracking-[-0.02em]"
                 style={{ fontSize: 'clamp(2.4rem, 4.8vw, 4.2rem)' }}
               >
-                The Playground &amp;{' '}
-                <span className="italic text-[#FF3B00]">Credential Vault</span>
+                <MaskTextReveal mode="line" delay={0}>
+                  The Playground &amp;{' '}
+                </MaskTextReveal>
+                <MaskTextReveal mode="line" delay={140} className="italic text-[#FF3B00]">
+                  Credential Vault
+                </MaskTextReveal>
               </h2>
             </div>
 

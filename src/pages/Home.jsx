@@ -5,6 +5,8 @@ import { EDITORIAL_PROFILE } from '../data/editorialPortfolioData';
 import SmoothScrollProvider, { scrollToTarget } from '../components/shared/SmoothScrollProvider';
 import CustomCursor from '../components/shared/CustomCursor';
 import FixedCornersHUD from '../components/hud/FixedCornersHUD';
+import VinylHalftonePreloader from '../components/ui/VinylHalftonePreloader';
+import ScrollProgressBar from '../components/ui/ScrollProgressBar';
 import HeroCanvas from '../components/hero/HeroCanvas';
 import EditorialShowcase from '../components/projects/EditorialShowcase';
 import PlaygroundVault from '../components/projects/PlaygroundVault';
@@ -20,6 +22,8 @@ export default function Home() {
   const [activeCaseStudy, setActiveCaseStudy] = useState(() =>
     routeSlug ? resolveCaseStudyItem(routeSlug) : null
   );
+  const [preloaderDone, setPreloaderDone] = useState(() => Boolean(routeSlug));
+  const [heroReady, setHeroReady] = useState(() => Boolean(routeSlug));
   const [emailCopied, setEmailCopied] = useState(false);
   const copyTimerRef = useRef(null);
 
@@ -91,8 +95,31 @@ export default function Home() {
 
   const isDrawerOpen = Boolean(activeCaseStudy);
 
+  const handlePreloaderExitStart = useCallback(() => {
+    setHeroReady(true);
+  }, []);
+
+  const handlePreloaderComplete = useCallback(() => {
+    setPreloaderDone(true);
+    setHeroReady(true);
+  }, []);
+
   return (
-    <SmoothScrollProvider isLocked={isDrawerOpen}>
+    <SmoothScrollProvider isLocked={isDrawerOpen || !preloaderDone}>
+      {/* Vinyl Halftone Record Preloader (Backstage Theme) */}
+      {!preloaderDone && (
+        <VinylHalftonePreloader
+          preset="backstage"
+          durationMs={2800}
+          enter="auto"
+          onExitStart={handlePreloaderExitStart}
+          onComplete={handlePreloaderComplete}
+        />
+      )}
+
+      {/* Top Scroll Progress Hairline Bar */}
+      <ScrollProgressBar />
+
       {/* Desktop Contextual Custom Cursor (z-index: 9999) */}
       <CustomCursor />
 
@@ -100,13 +127,13 @@ export default function Home() {
       <FixedCornersHUD
         onCopyEmail={handleCopyEmail}
         emailCopied={emailCopied}
-        isDrawerOpen={isDrawerOpen}
+        isDrawerOpen={isDrawerOpen || !preloaderDone}
       />
 
       {/* Main Interactive Editorial & Backstage Scrollable Canvas */}
       <main className="relative w-full min-h-screen bg-[#0E0E0E] selection:bg-[#FF3B00] selection:text-[#F6F5F0]">
         {/* Section 01: Interactive Backstage Hero + Draggable Stickers & VIP Lanyard */}
-        <HeroCanvas onOpenQuickProject={handleOpenCaseStudy} />
+        <HeroCanvas onOpenQuickProject={handleOpenCaseStudy} heroReady={heroReady} />
 
         {/* Section 02: Selected Works (Fanning Ticket Deck + Ticket / Asymmetric Grid / Hover Index) */}
         <EditorialShowcase onSelectWork={handleOpenCaseStudy} />
