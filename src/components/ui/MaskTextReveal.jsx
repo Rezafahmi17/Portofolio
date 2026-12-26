@@ -102,16 +102,16 @@ export default function MaskTextReveal({
           <span
             key={`${word}-${idx}`}
             className="inline-block overflow-hidden align-bottom"
-            style={{ paddingBottom: '0.06em', marginBottom: '-0.06em' }}
+            style={{ paddingBottom: '0.14em', marginBottom: '-0.14em' }}
           >
             <span
               className="inline-block will-change-transform"
               style={{
                 transform: shown
                   ? 'translate3d(0, 0%, 0) rotate(0deg)'
-                  : `translate3d(0, 118%, 0) rotate(${skew}deg)`,
+                  : `translate3d(0, 114%, 0) rotate(${skew}deg)`,
                 opacity: shown ? 1 : 0.01,
-                transition: `transform ${duration}ms ${ease} ${delay + idx * stagger}ms, opacity ${Math.round(duration * 0.65)}ms ease ${delay + idx * stagger}ms`,
+                transition: `transform ${duration}ms ${ease} ${delay + idx * stagger}ms, opacity ${Math.round(duration * 0.6)}ms ease ${delay + idx * stagger}ms`,
               }}
             >
               {word}
@@ -155,16 +155,16 @@ export default function MaskTextReveal({
     <Component
       ref={ref}
       className={`inline-block overflow-hidden align-bottom ${className}`}
-      style={{ paddingBottom: '0.06em', marginBottom: '-0.06em' }}
+      style={{ paddingBottom: '0.16em', marginBottom: '-0.16em' }}
     >
       <span
         className="inline-block will-change-transform"
         style={{
           transform: shown
             ? 'translate3d(0, 0%, 0) rotate(0deg)'
-            : `translate3d(0, 114%, 0) rotate(${skew}deg)`,
+            : `translate3d(0, 112%, 0) rotate(${skew}deg)`,
           opacity: shown ? 1 : 0.01,
-          transition: `transform ${duration}ms ${ease} ${delay}ms, opacity ${Math.round(duration * 0.6)}ms ease ${delay}ms`,
+          transition: `transform ${duration}ms ${ease} ${delay}ms, opacity ${Math.round(duration * 0.55)}ms ease ${delay}ms`,
         }}
       >
         {children ?? content}
